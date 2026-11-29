@@ -1176,8 +1176,8 @@ body.is-section .logo {
 .upcomingrelease-notification-bar-mobile { display: none; }
 .upcomingrelease-notification-information { display: block; }
 .upcomingrelease-notification-information-mobile { display: none; }
-.upcomingrelease-notification-button-saty-2 { display: block; }
-.upcomingrelease-notification-button-saty-2-mobile { display: none; }
+.upcomingrelease-notification-button-stay-2 { display: block; }
+.upcomingrelease-notification-button-stay-2-mobile { display: none; }
 /* ======================================
    RESPONSIVE: UPCOMINGRELEASE
 ====================================== */
@@ -2607,7 +2607,8 @@ body.is-section .logo {
     margin: 0px;
     padding: 0px;
 }
-/* VENTANA - NOTIFICACIÓN - CONTENEDOR */
+/* NOTIFICACIÓN - CONTENEDOR */
+.letsworktogether-notification-1,
 .letsworktogether-window-notification-1 {
     position: fixed;
     top: 50%;
@@ -2629,11 +2630,13 @@ body.is-section .logo {
     pointer-events: none;
     transition: opacity 0.3s ease, transform 0.3s ease;
 }
+.letsworktogether-notification-1.show,
 .letsworktogether-window-notification-1.show {
     opacity: 1;
     transform: translate(-50%, -50%) scale(1);
     pointer-events: auto;
 }
+.letsworktogether-notification-2,
 .letsworktogether-window-notification-2 {
     position: relative;
     width: 100%;
@@ -2647,7 +2650,8 @@ body.is-section .logo {
     margin: 0px;
     padding: 0px;
 }
-/* VENTANA - NOTIFICACIÓN - BARRA */
+/* NOTIFICACIÓN - BARRA */
+.letsworktogether-notification-bar,
 .letsworktogether-window-notification-bar {
     display: flex;
     justify-content: space-between;
@@ -2660,7 +2664,8 @@ body.is-section .logo {
     margin: 0px;
     padding: 10px;
 }
-/* VENTANA - NOTIFICACIÓN - TÍTULO */
+/* NOTIFICACIÓN - TÍTULO */
+.letsworktogether-notification-title,
 .letsworktogether-window-notification-title {
     display: block;
     font-family: 'Orbitron', sans-serif;
@@ -2673,11 +2678,13 @@ body.is-section .logo {
     margin: 0px;
     padding: 0px;
 }
+.letsworktogether-notification-title a,
 .letsworktogether-window-notification-title a {
     color: #2a0070 !important;
     text-decoration: none;
 }
-/* VENTANA - NOTIFICACIÓN - CONTENEDOR */
+/* NOTIFICACIÓN - CONTENEDOR */
+.letsworktogether-notification-3,
 .letsworktogether-window-notification-3 {
     width: 100%;
     box-sizing: border-box;
@@ -2687,6 +2694,7 @@ body.is-section .logo {
     margin: 0px;
     padding: 0px;
 }
+.letsworktogether-notification-4,
 .letsworktogether-window-notification-4 {
     width: 100%;
     box-sizing: border-box;
@@ -2699,14 +2707,16 @@ body.is-section .logo {
     margin: 0px;
     padding: 20px;
 }
-/* VENTANA - NOTIFICACIÓN - INFORMACIÓN */
+/* NOTIFICACIÓN - INFORMACIÓN */
+.letsworktogether-notification-information,
 .letsworktogether-window-notification-information {
     width: 100%;
     box-sizing: border-box;
     margin: 0px;
     padding: 0px;
 }
-/* VENTANA - NOTIFICACIÓN - TEXTO */
+/* NOTIFICACIÓN - TEXTO */
+.letsworktogether-notification-text,
 .letsworktogether-window-notification-text {
     font-family: 'Share Tech Mono', monospace;
     font-size: 1rem;
@@ -2717,7 +2727,8 @@ body.is-section .logo {
     margin: 0 0 10px 0;
     padding: 0px;
 }
-/* VENTANA - NOTIFICACIÓN - BOTÓN PERMANECER */
+/* NOTIFICACIÓN - BOTÓN PERMANECER */
+.letsworktogether-notification-button-stay-1,
 .letsworktogether-window-notification-button-close-1 {
     display: block;
     width: fit-content;
@@ -2733,12 +2744,14 @@ body.is-section .logo {
     padding: 0px;
     transition: border-color 0.15s ease;
 }
+.letsworktogether-notification-button-stay-1:hover,
 .letsworktogether-window-notification-button-close-1:hover {
     border-top-color: #8a55f0;
     border-left-color: #8a55f0;
     border-right-color: #ffffff;
     border-bottom-color: #ffffff;
 }
+.letsworktogether-notification-button-stay-2,
 .letsworktogether-window-notification-button-close-2 {
     display: block;
     width: fit-content;
@@ -2754,13 +2767,15 @@ body.is-section .logo {
     padding: 10px 20px;
     transition: border-color 0.15s ease;
 }
+.letsworktogether-notification-button-stay-2:hover,
 .letsworktogether-window-notification-button-close-2:hover {
     border-top-color: #b388ff;
     border-left-color: #b388ff;
     border-right-color: #e6ccff;
     border-bottom-color: #e6ccff;
 }
-/* VENTANA - NOTIFICACIÓN - BOTÓN PERMANECER - TEXT */
+/* NOTIFICACIÓN - BOTÓN PERMANECER - TEXT */
+.letsworktogether-notification-button-stay-text,
 .letsworktogether-window-notification-button-close-text {
     display: block;
     font-family: 'Orbitron', sans-serif;
@@ -2776,179 +2791,8 @@ body.is-section .logo {
     cursor: pointer;
     transition: filter 0.15s ease;
 }
+.letsworktogether-notification-button-stay-text:hover,
 .letsworktogether-window-notification-button-close-text:hover {
-    filter: brightness(1.1);
-}
-/* NOTIFICACIÓN - CONTENEDOR */
-.letsworktogether-notification-1 {
-    position: fixed;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%) scale(0.9);
-    z-index: 9999;
-    width: 90%;
-    max-width: 400px;
-    box-sizing: border-box;
-    background: transparent !important;
-    border-top: 2px solid #ffffff;
-    border-left: 2px solid #ffffff;
-    border-right: 2px solid #8a55f0;
-    border-bottom: 2px solid #8a55f0;
-    border-radius: 0px;
-    margin: 0px;
-    padding: 0px;
-    opacity: 0;
-    pointer-events: none;
-    transition: opacity 0.3s ease, transform 0.3s ease;
-}
-.letsworktogether-notification-1.show {
-    opacity: 1;
-    transform: translate(-50%, -50%) scale(1);
-    pointer-events: auto;
-}
-.letsworktogether-notification-2 {
-    position: relative;
-    width: 100%;
-    box-sizing: border-box;
-    background: transparent !important;
-    border-top: 2px solid #e6ccff;
-    border-left: 2px solid #e6ccff;
-    border-right: 2px solid #b388ff;
-    border-bottom: 2px solid #b388ff;
-    border-radius: 0px;
-    margin: 0px;
-    padding: 0px;
-}
-/* NOTIFICACIÓN - BARRA */
-.letsworktogether-notification-bar {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    width: 100%;
-    box-sizing: border-box;
-    background: #ff00a9 !important;
-    border: 4px solid #d0aaff;
-    border-radius: 0px;
-    margin: 0px;
-    padding: 10px;
-}
-/* NOTIFICACIÓN - TÍTULO */
-.letsworktogether-notification-title {
-    display: block;
-    font-family: 'Orbitron', sans-serif;
-    font-size: 1.2rem;
-    color: #2a0070 !important;
-    text-decoration: none;
-    text-transform: uppercase;
-    text-align: left;
-    line-height: 1;
-    margin: 0px;
-    padding: 0px;
-}
-.letsworktogether-notification-title a {
-    color: #2a0070 !important;
-    text-decoration: none;
-}
-/* NOTIFICACIÓN - CONTENEDOR */
-.letsworktogether-notification-3 {
-    width: 100%;
-    box-sizing: border-box;
-    background: transparent !important;
-    border: 4px solid #d0aaff;
-    border-radius: 0px;
-    margin: 0px;
-    padding: 0px;
-}
-.letsworktogether-notification-4 {
-    width: 100%;
-    box-sizing: border-box;
-    background: #00FFFF !important;
-    border-top: 2px solid #8a55f0;
-    border-left: 2px solid #8a55f0;
-    border-right: 2px solid #ffffff;
-    border-bottom: 2px solid #ffffff;
-    border-radius: 0px;
-    margin: 0px;
-    padding: 20px;
-}
-/* NOTIFICACIÓN - INFORMACIÓN */
-.letsworktogether-notification-information {
-    width: 100%;
-    box-sizing: border-box;
-    margin: 0px;
-    padding: 0px;
-}
-/* NOTIFICACIÓN - TEXTO */
-.letsworktogether-notification-text {
-    font-family: 'Share Tech Mono', monospace;
-    font-size: 1rem;
-    color: black !important;
-    text-transform: uppercase;
-    text-align: center;
-    line-height: 1.5;
-    margin: 0 0 10px 0;
-    padding: 0px;
-}
-/* NOTIFICACIÓN - BOTÓN PERMANECER */
-.letsworktogether-notification-button-stay-1 {
-    display: block;
-    width: fit-content;
-    box-sizing: border-box;
-    align-items: center;
-    background: transparent !important;
-    border-top: 2px solid #ffffff;
-    border-left: 2px solid #ffffff;
-    border-right: 2px solid #8a55f0;
-    border-bottom: 2px solid #8a55f0;
-    border-radius: 0px;
-    margin: 0px auto;
-    padding: 0px;
-    transition: border-color 0.15s ease;
-}
-.letsworktogether-notification-button-stay-1:hover {
-    border-top-color: #8a55f0;
-    border-left-color: #8a55f0;
-    border-right-color: #ffffff;
-    border-bottom-color: #ffffff;
-}
-.letsworktogether-notification-button-stay-2 {
-    display: block;
-    width: fit-content;
-    box-sizing: border-box;
-    align-items: center;
-    background: #d0aaff !important;
-    border-top: 2px solid #e6ccff;
-    border-left: 2px solid #e6ccff;
-    border-right: 2px solid #b388ff;
-    border-bottom: 2px solid #b388ff;
-    border-radius: 0px;
-    margin: 0px;
-    padding: 10px 20px;
-    transition: border-color 0.15s ease;
-}
-.letsworktogether-notification-button-stay-2:hover {
-    border-top-color: #b388ff;
-    border-left-color: #b388ff;
-    border-right-color: #e6ccff;
-    border-bottom-color: #e6ccff;
-}
-/* NOTIFICACIÓN - BOTÓN PERMANECER - TEXT */
-.letsworktogether-notification-button-stay-text {
-    display: block;
-    font-family: 'Orbitron', sans-serif;
-    font-size: 1.2rem;
-    font-weight: bold;
-    color: #2a0070 !important;
-    text-decoration: none;
-    text-transform: uppercase;
-    text-align: center;
-    line-height: 1;
-    margin: 0px;
-    padding: 0px;
-    cursor: pointer;
-    transition: filter 0.15s ease;
-}
-.letsworktogether-notification-button-stay-text:hover {
     filter: brightness(1.1);
 }
 /* ======================================
@@ -5144,26 +4988,16 @@ body.is-section .logo {
 }
 
 
-
-
-
-
-
-
-
-
-
 /* ======================================
    ALL SOCIAL MEDIA - PC
 ====================================== */
-/* CONTENEDOR */
 .allsocialmedia-container-1 {
     position: relative;
-    width: 600px;
+    width: 850px;
     background: transparent !important;
-    border-top:    2px solid #ffffff;
-    border-left:   2px solid #ffffff;
-    border-right:  2px solid #8a55f0;
+    border-top: 2px solid #ffffff;
+    border-left: 2px solid #ffffff;
+    border-right: 2px solid #8a55f0;
     border-bottom: 2px solid #8a55f0;
     border-radius: 0px;
     margin: 50px auto 50px auto;
@@ -5174,9 +5008,9 @@ body.is-section .logo {
     width: 100%;
     box-sizing: border-box;
     background: transparent !important;
-    border-top:    2px solid #e6ccff;
-    border-left:   2px solid #e6ccff;
-    border-right:  2px solid #b388ff;
+    border-top: 2px solid #e6ccff;
+    border-left: 2px solid #e6ccff;
+    border-right: 2px solid #b388ff;
     border-bottom: 2px solid #b388ff;
     border-radius: 0px;
     margin: 0px;
@@ -5193,7 +5027,7 @@ body.is-section .logo {
     border: 4px solid #d0aaff;
     border-radius: 0px;
     margin: 0px;
-    padding: 15px;
+    padding: 20px;
 }
 /* TÍTULO */
 .allsocialmedia-title {
@@ -5204,7 +5038,7 @@ body.is-section .logo {
     text-decoration: none;
     text-transform: uppercase;
     text-align: left;
-    line-height: 1.6;
+    line-height: 1;
     margin: 0px;
     padding: 0px;
 }
@@ -5212,8 +5046,8 @@ body.is-section .logo {
     color: #ff00a9 !important;
     text-decoration: none;
 }
-/* BOTÓN - CERRAR */
-.allsocialmedia-button-1 {
+/* BOTÓN CERRAR */
+.allsocialmedia-button-close-1 {
     display: flex;
     width: 40px;
     height: 40px;
@@ -5221,59 +5055,61 @@ body.is-section .logo {
     justify-content: center;
     align-items: center;
     background: transparent !important;
-    border-top:    2px solid #ffffff;
-    border-left:   2px solid #ffffff;
-    border-right:  2px solid #8a55f0;
+    border-top: 2px solid #ffffff;
+    border-left: 2px solid #ffffff;
+    border-right: 2px solid #8a55f0;
     border-bottom: 2px solid #8a55f0;
     border-radius: 0px;
     margin: 0px;
     padding: 0px;
     transition: border-color 0.15s ease;
 }
-.allsocialmedia-button-1:hover {
-    border-top-color:    #8a55f0;
-    border-left-color:   #8a55f0;
-    border-right-color:  #ffffff;
+.allsocialmedia-button-close-1:hover {
+    border-top-color: #8a55f0;
+    border-left-color: #8a55f0;
+    border-right-color: #ffffff;
     border-bottom-color: #ffffff;
 }
-.allsocialmedia-button-2 {
+.allsocialmedia-button-close-2 {
     display: flex;
     width: 100%;
     height: 100%;
     box-sizing: border-box;
     justify-content: center;
     align-items: center;
-    background: #d0aaff;
-    border-top:    2px solid #e6ccff;
-    border-left:   2px solid #e6ccff;
-    border-right:  2px solid #b388ff;
+    background: #d0aaff !important;
+    border-top: 2px solid #e6ccff;
+    border-left: 2px solid #e6ccff;
+    border-right: 2px solid #b388ff;
     border-bottom: 2px solid #b388ff;
     border-radius: 0px;
     margin: 0px;
     padding: 10px;
     transition: border-color 0.15s ease;
 }
-.allsocialmedia-button-2:hover {
-    border-top-color:    #b388ff;
-    border-left-color:   #b388ff;
-    border-right-color:  #e6ccff;
+.allsocialmedia-button-close-2:hover {
+    border-top-color: #b388ff;
+    border-left-color: #b388ff;
+    border-right-color: #e6ccff;
     border-bottom-color: #e6ccff;
 }
-/* BOTÓN - CERRAR - TEXT */
-.allsocialmedia-button-text {
+/* BOTÓN CERRAR - TEXT */
+.allsocialmedia-button-close-text {
     display: block;
     font-family: 'Orbitron', sans-serif;
     font-size: 1.2rem;
+    font-weight: bold;
     color: #2a0070 !important;
     text-decoration: none;
     text-transform: uppercase;
+    text-align: center;
     line-height: 1;
     margin: 0px;
     padding: 0px;
     cursor: pointer;
     transition: filter 0.15s ease;
 }
-.allsocialmedia-button-text:hover {
+.allsocialmedia-button-close-text:hover {
     filter: brightness(1.1);
 }
 /* CONTENIDO */
@@ -5290,9 +5126,9 @@ body.is-section .logo {
     width: 100%;
     box-sizing: border-box;
     background: #3f00a8 !important;
-    border-top:    2px solid #8a55f0;
-    border-left:   2px solid #8a55f0;
-    border-right:  2px solid #ffffff;
+    border-top: 2px solid #8a55f0;
+    border-left: 2px solid #8a55f0;
+    border-right: 2px solid #ffffff;
     border-bottom: 2px solid #ffffff;
     border-radius: 0px;
     margin: 0px;
@@ -5392,7 +5228,7 @@ body.is-section .logo {
     margin: 8px 0px 0px 0px;
     padding: 0px;
 }
-/* NOTIFICACIÓN - PC */
+/* NOTIFICACIÓN - CONTENEDOR */
 .allsocialmedia-notification-1 {
     position: fixed;
     top: 50%;
@@ -5403,9 +5239,9 @@ body.is-section .logo {
     max-width: 400px;
     box-sizing: border-box;
     background: transparent !important;
-    border-top:    2px solid #ffffff;
-    border-left:   2px solid #ffffff;
-    border-right:  2px solid #8a55f0;
+    border-top: 2px solid #ffffff;
+    border-left: 2px solid #ffffff;
+    border-right: 2px solid #8a55f0;
     border-bottom: 2px solid #8a55f0;
     border-radius: 0px;
     margin: 0px;
@@ -5424,9 +5260,9 @@ body.is-section .logo {
     width: 100%;
     box-sizing: border-box;
     background: transparent !important;
-    border-top:    2px solid #e6ccff;
-    border-left:   2px solid #e6ccff;
-    border-right:  2px solid #b388ff;
+    border-top: 2px solid #e6ccff;
+    border-left: 2px solid #e6ccff;
+    border-right: 2px solid #b388ff;
     border-bottom: 2px solid #b388ff;
     border-radius: 0px;
     margin: 0px;
@@ -5443,8 +5279,9 @@ body.is-section .logo {
     border: 4px solid #d0aaff;
     border-radius: 0px;
     margin: 0px;
-    padding: 4px 12px;
+    padding: 10px;
 }
+/* NOTIFICACIÓN - TÍTULO */
 .allsocialmedia-notification-title {
     display: block;
     font-family: 'Orbitron', sans-serif;
@@ -5453,7 +5290,7 @@ body.is-section .logo {
     text-decoration: none;
     text-transform: uppercase;
     text-align: left;
-    line-height: 1.4;
+    line-height: 1;
     margin: 0px;
     padding: 0px;
 }
@@ -5475,9 +5312,9 @@ body.is-section .logo {
     width: 100%;
     box-sizing: border-box;
     background: #00FFFF !important;
-    border-top:    2px solid #8a55f0;
-    border-left:   2px solid #8a55f0;
-    border-right:  2px solid #ffffff;
+    border-top: 2px solid #8a55f0;
+    border-left: 2px solid #8a55f0;
+    border-right: 2px solid #ffffff;
     border-bottom: 2px solid #ffffff;
     border-radius: 0px;
     margin: 0px;
@@ -5498,69 +5335,69 @@ body.is-section .logo {
     text-transform: uppercase;
     text-align: center;
     line-height: 1.5;
-    margin: 0 0 15px 0;
+    margin: 0 0 10px 0;
     padding: 0px;
 }
 /* NOTIFICACIÓN - BOTÓN PERMANECER */
-.allsocialmedia-notification-button-1 {
-    display: flex;
+.allsocialmedia-notification-button-stay-1 {
+    display: block;
     width: fit-content;
     box-sizing: border-box;
-    justify-content: center;
     align-items: center;
     background: transparent !important;
-    border-top:    2px solid #ffffff;
-    border-left:   2px solid #ffffff;
-    border-right:  2px solid #8a55f0;
+    border-top: 2px solid #ffffff;
+    border-left: 2px solid #ffffff;
+    border-right: 2px solid #8a55f0;
     border-bottom: 2px solid #8a55f0;
     border-radius: 0px;
     margin: 0px auto;
     padding: 0px;
     transition: border-color 0.15s ease;
 }
-.allsocialmedia-notification-button-1:hover {
-    border-top-color:    #8a55f0;
-    border-left-color:   #8a55f0;
-    border-right-color:  #ffffff;
+.allsocialmedia-notification-button-stay-1:hover {
+    border-top-color: #8a55f0;
+    border-left-color: #8a55f0;
+    border-right-color: #ffffff;
     border-bottom-color: #ffffff;
 }
-.allsocialmedia-notification-button-2 {
-    display: flex;
-    width: 100%;
-    height: 100%;
+.allsocialmedia-notification-button-stay-2 {
+    display: block;
+    width: fit-content;
     box-sizing: border-box;
-    justify-content: center;
     align-items: center;
     background: #d0aaff !important;
-    border-top:    2px solid #e6ccff;
-    border-left:   2px solid #e6ccff;
-    border-right:  2px solid #b388ff;
+    border-top: 2px solid #e6ccff;
+    border-left: 2px solid #e6ccff;
+    border-right: 2px solid #b388ff;
     border-bottom: 2px solid #b388ff;
     border-radius: 0px;
     margin: 0px;
     padding: 10px 20px;
     transition: border-color 0.15s ease;
 }
-.allsocialmedia-notification-button-2:hover {
-    border-top-color:    #b388ff;
-    border-left-color:   #b388ff;
-    border-right-color:  #e6ccff;
+.allsocialmedia-notification-button-stay-2:hover {
+    border-top-color: #b388ff;
+    border-left-color: #b388ff;
+    border-right-color: #e6ccff;
     border-bottom-color: #e6ccff;
 }
 /* NOTIFICACIÓN - BOTÓN PERMANECER - TEXT */
-.allsocialmedia-notification-button-text {
+.allsocialmedia-notification-button-stay-text {
     display: block;
     font-family: 'Orbitron', sans-serif;
     font-size: 1.2rem;
+    font-weight: bold;
     color: #2a0070 !important;
+    text-decoration: none;
     text-transform: uppercase;
+    text-align: center;
     line-height: 1;
     margin: 0px;
     padding: 0px;
     cursor: pointer;
     transition: filter 0.15s ease;
 }
-.allsocialmedia-notification-button-text:hover {
+.allsocialmedia-notification-button-stay-text:hover {
     filter: brightness(1.1);
 }
 /* ======================================
@@ -5574,21 +5411,20 @@ body.is-section .logo {
 .allsocialmedia-notification-bar-mobile { display: none; }
 .allsocialmedia-notification-information { display: block; }
 .allsocialmedia-notification-information-mobile { display: none; }
-.allsocialmedia-notification-button-2 { display: block; }
-.allsocialmedia-notification-button-2-mobile { display: none; }
+.allsocialmedia-notification-button-stay-2 { display: block; }
+.allsocialmedia-notification-button-stay-2-mobile { display: none; }
 /* ======================================
    RESPONSIVE: ALL SOCIAL MEDIA
 ====================================== */
-/* CONTENEDOR */
-@media (max-width: 768px) {
+@media (max-width: 600px) {
     .allsocialmedia-container-1-mobile {
         position: relative;
         width: 90%;
         box-sizing: border-box;
         background: transparent !important;
-        border-top:    2px solid #ffffff;
-        border-left:   2px solid #ffffff;
-        border-right:  2px solid #8a55f0;
+        border-top: 2px solid #ffffff;
+        border-left: 2px solid #ffffff;
+        border-right: 2px solid #8a55f0;
         border-bottom: 2px solid #8a55f0;
         border-radius: 0px;
         margin: 40px auto 40px auto;
@@ -5599,9 +5435,9 @@ body.is-section .logo {
         width: 100%;
         box-sizing: border-box;
         background: transparent !important;
-        border-top:    2px solid #e6ccff;
-        border-left:   2px solid #e6ccff;
-        border-right:  2px solid #b388ff;
+        border-top: 2px solid #e6ccff;
+        border-left: 2px solid #e6ccff;
+        border-right: 2px solid #b388ff;
         border-bottom: 2px solid #b388ff;
         border-radius: 0px;
         margin: 0px;
@@ -5610,17 +5446,17 @@ body.is-section .logo {
     /* BARRA */
     .allsocialmedia-bar-mobile {
         display: flex;
-        justify-content: space-between;
-        align-items: center;
         width: 100%;
         box-sizing: border-box;
+        justify-content: space-between;
+        align-items: center;
         background: #2a0070 !important;
         border: 4px solid #d0aaff;
         border-radius: 0px;
         margin: 0px;
         padding: 10px;
     }
-    /* TÍTULO */ 
+    /* TÍTULO */
     .allsocialmedia-title-mobile {
         display: block;
         font-family: 'Orbitron', sans-serif;
@@ -5629,7 +5465,7 @@ body.is-section .logo {
         text-decoration: none;
         text-transform: uppercase;
         text-align: left;
-        line-height: 1.3;
+        line-height: 1;
         margin: 0px;
         padding: 0px;
     }
@@ -5637,8 +5473,8 @@ body.is-section .logo {
         color: #ff00a9 !important;
         text-decoration: none;
     }
-    /* BOTÓN - CERRAR */
-    .allsocialmedia-button-1-mobile {
+    /* BOTÓN CERRAR */
+    .allsocialmedia-button-close-1-mobile {
         position: relative;
         display: flex;
         width: 35px;
@@ -5647,59 +5483,61 @@ body.is-section .logo {
         justify-content: center;
         align-items: center;
         background: transparent !important;
-        border-top:    2px solid #ffffff;
-        border-left:   2px solid #ffffff;
-        border-right:  2px solid #8a55f0;
+        border-top: 2px solid #ffffff;
+        border-left: 2px solid #ffffff;
+        border-right: 2px solid #8a55f0;
         border-bottom: 2px solid #8a55f0;
         border-radius: 0px;
         margin: 0px;
         padding: 0px;
         transition: border-color 0.15s ease;
     }
-    .allsocialmedia-button-1-mobile:hover {
-        border-top-color:    #8a55f0;
-        border-left-color:   #8a55f0;
-        border-right-color:  #ffffff;
+    .allsocialmedia-button-close-1-mobile:hover {
+        border-top-color: #8a55f0;
+        border-left-color: #8a55f0;
+        border-right-color: #ffffff;
         border-bottom-color: #ffffff;
     }
-    .allsocialmedia-button-2-mobile {
+    .allsocialmedia-button-close-2-mobile {
         position: relative;
         display: flex;
-        justify-content: center;
-        align-items: center;
         width: 100%;
         height: 100%;
         box-sizing: border-box;
+        justify-content: center;
+        align-items: center;
         background: #d0aaff;
-        border-top:    2px solid #e6ccff;
-        border-left:   2px solid #e6ccff;
-        border-right:  2px solid #b388ff;
+        border-top: 2px solid #e6ccff;
+        border-left: 2px solid #e6ccff;
+        border-right: 2px solid #b388ff;
         border-bottom: 2px solid #b388ff;
         border-radius: 0px;
         margin: 0px;
         padding: 10px;
         transition: border-color 0.15s ease;
     }
-    .allsocialmedia-button-2-mobile:hover {
-        border-top-color:    #b388ff;
-        border-left-color:   #b388ff;
-        border-right-color:  #e6ccff;
+    .allsocialmedia-button-close-2-mobile:hover {
+        border-top-color: #b388ff;
+        border-left-color: #b388ff;
+        border-right-color: #e6ccff;
         border-bottom-color: #e6ccff;
     }
-      /* BOTÓN - CERRAR - TEXT */
-    .allsocialmedia-button-text-mobile {
+    /* BOTÓN CERRAR - TEXT */
+    .allsocialmedia-button-close-text-mobile {
         display: block;
         font-family: 'Orbitron', sans-serif;
         font-size: 1rem;
+        font-weight: bold;
         color: #2a0070 !important;
         text-decoration: none;
         text-transform: uppercase;
+        text-align: center;
         line-height: 1;
         margin: 0px;
         padding: 0px;
         transition: filter 0.15s ease;
     }
-    .allsocialmedia-button-text-mobile:hover {
+    .allsocialmedia-button-close-text-mobile:hover {
         filter: brightness(1.1);
     }
     /* CONTENEDOR */
@@ -5716,9 +5554,9 @@ body.is-section .logo {
         width: 100%;
         box-sizing: border-box;
         background: #3f00a8 !important;
-        border-top:    2px solid #8a55f0;
-        border-left:   2px solid #8a55f0;
-        border-right:  2px solid #ffffff;
+        border-top: 2px solid #8a55f0;
+        border-left: 2px solid #8a55f0;
+        border-right: 2px solid #ffffff;
         border-bottom: 2px solid #ffffff;
         border-radius: 0px;
         margin: 0px;
@@ -5822,77 +5660,7 @@ body.is-section .logo {
         margin: 5px 0px 0px 0px;
         padding: 0px;
     }
-    /* NOTIFICACIÓN - MOBILE */
-    .allsocialmedia-notification-1-mobile {
-        position: fixed;
-        top: 50%;
-        left: 50%;
-        transform: translate(-50%, -50%) scale(0.9);
-        z-index: 9999;
-        width: 90%;
-        max-width: 400px;
-        box-sizing: border-box;
-        background: transparent !important;
-        border-top:    2px solid #ffffff;
-        border-left:   2px solid #ffffff;
-        border-right:  2px solid #8a55f0;
-        border-bottom: 2px solid #8a55f0;
-        border-radius: 0px;
-        margin: 0px;
-        padding: 0px;
-        opacity: 0;
-        pointer-events: none;
-        transition: opacity 0.3s ease, transform 0.3s ease;
-    }
-    .allsocialmedia-notification-1-mobile.show {
-        opacity: 1;
-        transform: translate(-50%, -50%) scale(1);
-        pointer-events: auto;
-    }
-    .allsocialmedia-notification-2-mobile {
-        position: relative;
-        width: 100%;
-        box-sizing: border-box;
-        background: transparent !important;
-        border-top:    2px solid #e6ccff;
-        border-left:   2px solid #e6ccff;
-        border-right:  2px solid #b388ff;
-        border-bottom: 2px solid #b388ff;
-        border-radius: 0px;
-        margin: 0px;
-        padding: 0px;
-    }
-    /* NOTIFICACIÓN - BARRA */
-    .allsocialmedia-notification-bar-mobile {
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        width: 100%;
-        box-sizing: border-box;
-        background: #ff00a9 !important;
-        border: 4px solid #d0aaff;
-        border-radius: 0px;
-        margin: 0px;
-        padding: 4px 12px;
-    }
-    /* NOTIFICACIÓN - TÍTULO */
-    .allsocialmedia-notification-title-mobile {
-        display: block;
-        font-family: 'Orbitron', sans-serif;
-        font-size: 1rem;
-        color: #2a0070 !important;
-        text-decoration: none;
-        text-transform: uppercase;
-        text-align: left;
-        line-height: 1.4;
-        margin: 0px;
-        padding: 0px;
-    }
-    .allsocialmedia-notification-title-mobile a {
-        color: #2a0070 !important;
-        text-decoration: none;
-    }
-    /* NOTIFICACIÓN - CONTENIDO */
+      /* NOTIFICACIÓN - CONTENEDOR */
     .allsocialmedia-notification-3-mobile {
         width: 100%;
         box-sizing: border-box;
@@ -5906,9 +5674,9 @@ body.is-section .logo {
         width: 100%;
         box-sizing: border-box;
         background: #00FFFF !important;
-        border-top:    2px solid #8a55f0;
-        border-left:   2px solid #8a55f0;
-        border-right:  2px solid #ffffff;
+        border-top: 2px solid #8a55f0;
+        border-left: 2px solid #8a55f0;
+        border-right: 2px solid #ffffff;
         border-bottom: 2px solid #ffffff;
         border-radius: 0px;
         margin: 0px;
@@ -5929,85 +5697,92 @@ body.is-section .logo {
         text-transform: uppercase;
         text-align: center;
         line-height: 1.5;
-        margin: 0 0 15px 0;
+        margin: 0 0 10px 0;
         padding: 0px;
     }
-    /* BOTÓN - PERMANECER */
-    .allsocialmedia-notification-button-1-mobile {
-        display: flex;
-        justify-content: center;
-        align-items: center;
+    /* NOTIFICACIÓN - BOTÓN - PERMANECER */
+    .allsocialmedia-notification-button-stay-1-mobile {
+        display: block;
         width: fit-content;
         box-sizing: border-box;
+        align-items: center;
         background: transparent !important;
-        border-top:    2px solid #ffffff;
-        border-left:   2px solid #ffffff;
-        border-right:  2px solid #8a55f0;
+        border-top: 2px solid #ffffff;
+        border-left: 2px solid #ffffff;
+        border-right: 2px solid #8a55f0;
         border-bottom: 2px solid #8a55f0;
         border-radius: 0px;
         margin: 0px auto;
         padding: 0px;
         transition: border-color 0.15s ease;
     }
-    .allsocialmedia-notification-button-1-mobile:hover {
-        border-top-color:    #8a55f0;
-        border-left-color:   #8a55f0;
-        border-right-color:  #ffffff;
+    .allsocialmedia-notification-button-stay-1-mobile:hover {
+        border-top-color: #8a55f0;
+        border-left-color: #8a55f0;
+        border-right-color: #ffffff;
         border-bottom-color: #ffffff;
     }
-    .allsocialmedia-notification-button-2-mobile {
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        width: 100%;
-        height: 100%;
+    .allsocialmedia-notification-button-stay-2-mobile {
+        display: block;
+        width: fit-content;
         box-sizing: border-box;
+        align-items: center;
         background: #d0aaff !important;
-        border-top:    2px solid #e6ccff;
-        border-left:   2px solid #e6ccff;
-        border-right:  2px solid #b388ff;
+        border-top: 2px solid #e6ccff;
+        border-left: 2px solid #e6ccff;
+        border-right: 2px solid #b388ff;
         border-bottom: 2px solid #b388ff;
         border-radius: 0px;
         margin: 0px;
         padding: 10px 20px;
         transition: border-color 0.15s ease;
     }
-    .allsocialmedia-notification-button-2-mobile:hover {
-        border-top-color:    #b388ff;
-        border-left-color:   #b388ff;
-        border-right-color:  #e6ccff;
+    .allsocialmedia-notification-button-stay-2-mobile:hover {
+        border-top-color: #b388ff;
+        border-left-color: #b388ff;
+        border-right-color: #e6ccff;
         border-bottom-color: #e6ccff;
     }
-    /* BOTÓN - PERMANECER - TEXT */
-    .allsocialmedia-notification-button-text-mobile {
+    /* NOTIFICACIÓN - BOTÓN PERMANECER - TEXT */
+    .allsocialmedia-notification-button-stay-text-mobile {
         display: block;
         font-family: 'Orbitron', sans-serif;
         font-size: 1rem;
+        font-weight: bold;
         color: #2a0070 !important;
+        text-decoration: none;
         text-transform: uppercase;
+        text-align: center;
         line-height: 1;
+        margin: 0px;
+        padding: 0px;
         cursor: pointer;
         transition: filter 0.15s ease;
     }
-    .allsocialmedia-notification-button-text-mobile:hover {
+    .allsocialmedia-notification-button-stay-text-mobile:hover {
         filter: brightness(1.1);
     }
     /* ======================================
        CONTROL
     ====================================== */
-.allsocialmedia-container-1 { display: none; }
-.allsocialmedia-container-1-mobile { display: block; }
-.allsocialmedia-notification-1 { display: none; }
-.allsocialmedia-notification-1-mobile { display: block; }
-.allsocialmedia-notification-bar { display: none; }
-.allsocialmedia-notification-bar-mobile { display: block; }
-.allsocialmedia-notification-information { display: none; }
-.allsocialmedia-notification-information-mobile { display: block; }
-.allsocialmedia-notification-button-2 { display: none; }
-.allsocialmedia-notification-button-2-mobile { display: block; }
+    .allsocialmedia-container-1 { display: none; }
+    .allsocialmedia-container-1-mobile { display: block; }
+    .allsocialmedia-notification-1 { display: none; }
+    .allsocialmedia-notification-1-mobile { display: block; }
+    .allsocialmedia-notification-bar { display: none; }
+    .allsocialmedia-notification-bar-mobile { display: block; }
+    .allsocialmedia-notification-information { display: none; }
+    .allsocialmedia-notification-information-mobile { display: block; }
+    .allsocialmedia-notification-button-stay-2 { display: none; }
+    .allsocialmedia-notification-button-stay-2-mobile { display: block; }
 }
-
-
+@media (max-width: 360px) {
+    .allsocialmedia-title-mobile { font-size: 1.5rem; }
+}
+@media (max-width: 320px) {
+    .allsocialmedia-title-mobile { font-size: 1.3rem; }
+    .allsocialmedia-text-mobile { font-size: 0.8rem; }
+}
 
 
 
