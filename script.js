@@ -386,6 +386,13 @@ document.addEventListener('DOMContentLoaded', function () {
 
 
 
+
+
+
+
+
+
+
 /* ======================================
    SCRIPT: NOTIFICACIÓN SOCIAL MEDIA CONTENT - PC
 ====================================== */
@@ -423,6 +430,44 @@ document.addEventListener('DOMContentLoaded', function () {
     }
 });
 
+
+
+/* ======================================
+   SCRIPT: NOTIFICACIÓN ALL SOCIAL MEDIA - PC
+====================================== */
+document.addEventListener('DOMContentLoaded', function () {
+    const closeBtn        = document.getElementById('allsocialmedia-button-close');
+    const notification    = document.getElementById('allsocialmedia-notification');
+    const notificationBtn = document.getElementById('allsocialmedia-button-stay');
+    if (closeBtn && notification && notificationBtn) {
+        // Al hacer clic en la X → mostrar notificación
+        closeBtn.addEventListener('click', () => {
+            notification.classList.add('show');
+        });
+        // Al hacer clic en STAY → ocultar notificación
+        notificationBtn.addEventListener('click', () => {
+            notification.classList.remove('show');
+        });
+    }
+});
+/* ======================================
+   SCRIPT: NOTIFICACIÓN ALL SOCIAL MEDIA - MOBILE
+====================================== */
+document.addEventListener('DOMContentLoaded', function () {
+    const closeBtnMobile        = document.getElementById('allsocialmedia-button-close-mobile');
+    const notificationMobile    = document.getElementById('allsocialmedia-notification-mobile');
+    const notificationBtnMobile = document.getElementById('allsocialmedia-button-stay-mobile');
+    if (closeBtnMobile && notificationMobile && notificationBtnMobile) {
+        // Al hacer clic en la X → mostrar notificación
+        closeBtnMobile.addEventListener('click', () => {
+            notificationMobile.classList.add('show');
+        });
+        // Al hacer clic en STAY → ocultar notificación
+        notificationBtnMobile.addEventListener('click', () => {
+            notificationMobile.classList.remove('show');
+        });
+    }
+});
 
 
 
