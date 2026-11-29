@@ -5967,25 +5967,6 @@ body.is-section .logo {
 }
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 /* ======================================
    UNIVERSE - PC
 ====================================== */
@@ -6045,7 +6026,7 @@ body.is-section .logo {
     text-decoration: none;
 }
 /* BOTÓN CERRAR */
-.universe-button-1 {
+.universe-button-close-1 {
     display: flex;
     width: 40px;
     height: 40px;
@@ -6062,13 +6043,13 @@ body.is-section .logo {
     padding: 0px;
     transition: border-color 0.15s ease;    
 }
-.universe-button-1:hover {
+.universe-button-close-1:hover {
     border-top-color:    #8a55f0;
     border-left-color:   #8a55f0;
     border-right-color:  #ffffff;
     border-bottom-color: #ffffff;
 }
-.universe-button-2 {
+.universe-button-close-2 {
     display: flex;
     width: 100%;
     height: 100%;
@@ -6085,14 +6066,14 @@ body.is-section .logo {
     padding: 10px;
     transition: border-color 0.15s ease;    
 }
-.universe-button-2:hover {
+.universe-button-close-2:hover {
     border-top-color:    #b388ff;
     border-left-color:   #b388ff;
     border-right-color:  #e6ccff;
     border-bottom-color: #e6ccff;
 }
 /* BOTÓN - CERRAR - TEXTO */
-.universe-button-text {
+.universe-button-close-text {
     display: block;
     font-family: 'Orbitron', sans-serif;
     font-size: 1.2rem;
@@ -6105,7 +6086,7 @@ body.is-section .logo {
     cursor: pointer;
     transition: filter 0.15s ease;    
 }
-.universe-button-text:hover {
+.universe-button-close-text:hover {
     filter: brightness(1.1);
 }
 /* CONTENEDOR */
@@ -6152,7 +6133,7 @@ body.is-section .logo {
 }
 .universe-text-end,
 .universe-text-end-2 {
-text-align: right;
+    text-align: right;
 }    
 .universe-text-end-2 {
     margin-bottom: 0px;
@@ -6267,7 +6248,7 @@ text-align: right;
     padding: 0px;
 }
 /* NOTIFICACIÓN - BOTÓN PERMANECER */
-.universe-notification-button-1 {
+.universe-notification-button-stay-1 {
     display: block;
     width: fit-content;
     box-sizing: border-box;
@@ -6282,13 +6263,13 @@ text-align: right;
     padding: 0px;
     transition: border-color 0.15s ease;
 }
-.universe-notification-button-1:hover {
+.universe-notification-button-stay-1:hover {
     border-top-color:    #8a55f0;
     border-left-color:   #8a55f0;
     border-right-color:  #ffffff;
     border-bottom-color: #ffffff;
 }
-.universe-notification-button-2 {
+.universe-notification-button-stay-2 {
     display: block;
     width: fit-content;
     box-sizing: border-box;
@@ -6303,14 +6284,14 @@ text-align: right;
     padding: 10px 20px;
     transition: border-color 0.15s ease;
 }
-.universe-notification-button-2:hover {
+.universe-notification-button-stay-2:hover {
     border-top-color:    #b388ff;
     border-left-color:   #b388ff;
     border-right-color:  #e6ccff;
     border-bottom-color: #e6ccff;
 }
 /* NOTIFICACIÓN - BOTÓN PERMANECER - TEXTO */
-.universe-notification-button-text {
+.universe-notification-button-stay-text {
     display: block;
     font-family: 'Orbitron', sans-serif;
     font-size: 1.2rem;
@@ -6325,7 +6306,7 @@ text-align: right;
     cursor: pointer;
     transition: filter 0.15s ease;
 }
-.universe-notification-button-text:hover {
+.universe-notification-button-stay-text:hover {
     filter: brightness(1.1);
 }
 /* ======================================
@@ -6339,8 +6320,8 @@ text-align: right;
 .universe-notification-bar-mobile { display: none; }
 .universe-notification-information { display: block; }
 .universe-notification-information-mobile { display: none; }
-.universe-notification-button-2 { display: block; }
-.universe-notification-button-2-mobile { display: none; }
+.universe-notification-button-stay-2 { display: block; }
+.universe-notification-button-stay-2-mobile { display: none; }
 /* ======================================
    RESPONSIVE: UNIVERSE
 ====================================== */
@@ -6402,6 +6383,7 @@ text-align: right;
         text-decoration: none;
     }
     /* BOTÓN CERRAR */
+    .universe-button-close-1-mobile,
     .universe-button-1-mobile {
         position: relative;
         display: flex;
@@ -6420,12 +6402,14 @@ text-align: right;
         padding: 0px;
         transition: border-color 0.15s ease;
     }
+    .universe-button-close-1-mobile:hover,
     .universe-button-1-mobile:hover {
         border-top-color:    #8a55f0;
         border-left-color:   #8a55f0;
         border-right-color:  #ffffff;
         border-bottom-color: #ffffff;
     }
+    .universe-button-close-2-mobile,
     .universe-button-2-mobile {
         position: relative;
         display: flex;
@@ -6444,6 +6428,7 @@ text-align: right;
         padding: 10px;
         transition: border-color 0.15s ease;
     }
+    .universe-button-close-2-mobile:hover,
     .universe-button-2-mobile:hover {
         border-top-color:    #b388ff;
         border-left-color:   #b388ff;
@@ -6451,6 +6436,7 @@ text-align: right;
         border-bottom-color: #e6ccff;
     }
     /* BOTÓN CERRAR - TEXTO */
+    .universe-button-close-text-mobile,
     .universe-button-text-mobile {
         display: block;
         font-family: 'Orbitron', sans-serif;
@@ -6462,9 +6448,11 @@ text-align: right;
         text-align: center;
         line-height: 1;
         margin: 0px;
-        padding: 0px;        
+        padding: 0px;
+        cursor: pointer;
         transition: filter 0.15s ease;
     }
+    .universe-button-close-text-mobile:hover,
     .universe-button-text-mobile:hover {
         filter: brightness(1.1);
     }
@@ -6627,6 +6615,7 @@ text-align: right;
         padding: 0px;
     }
     /* NOTIFICACIÓN - BOTÓN PERMANECER */
+    .universe-notification-button-stay-1-mobile,
     .universe-notification-button-1-mobile {
         display: block;
         width: fit-content;
@@ -6642,12 +6631,14 @@ text-align: right;
         padding: 0px;
         transition: border-color 0.15s ease;
     }
+    .universe-notification-button-stay-1-mobile:hover,
     .universe-notification-button-1-mobile:hover {
         border-top-color:    #8a55f0;
         border-left-color:   #8a55f0;
         border-right-color:  #ffffff;
         border-bottom-color: #ffffff;
     }
+    .universe-notification-button-stay-2-mobile,
     .universe-notification-button-2-mobile {
         display: block;
         width: fit-content;
@@ -6663,13 +6654,15 @@ text-align: right;
         padding: 10px 20px;
         transition: border-color 0.15s ease;
     }
+    .universe-notification-button-stay-2-mobile:hover,
     .universe-notification-button-2-mobile:hover {
         border-top-color:    #b388ff;
         border-left-color:   #b388ff;
         border-right-color:  #e6ccff;
         border-bottom-color: #e6ccff;
     }
-    /* NOTIFICACIÓN - BOTÓN PERMANECER -TEXTO */
+    /* NOTIFICACIÓN - BOTÓN PERMANECER - TEXTO */
+    .universe-notification-button-stay-text-mobile,
     .universe-notification-button-text-mobile {
         display: block;
         font-family: 'Orbitron', sans-serif;
@@ -6685,6 +6678,7 @@ text-align: right;
         cursor: pointer;
         transition: filter 0.15s ease;
     }
+    .universe-notification-button-stay-text-mobile:hover,
     .universe-notification-button-text-mobile:hover {
         filter: brightness(1.1);
     }
@@ -6699,8 +6693,8 @@ text-align: right;
 .universe-notification-bar-mobile { display: block; }
 .universe-notification-information { display: none; }
 .universe-notification-information-mobile { display: block; }
-.universe-notification-button-2 { display: none; }
-.universe-notification-button-2-mobile { display: block; }
+.universe-notification-button-stay-2 { display: none; }
+.universe-notification-button-stay-2-mobile { display: block; }
 }
 @media (max-width: 360px) {
     .universe-title-mobile { font-size: 1.5rem; }
@@ -6770,6 +6764,7 @@ text-align: right;
     text-decoration: none;
 }
 /* BOTÓN CERRAR */
+.biography-button-close-1,
 .biography-button-1 {
     display: flex;
     width: 40px;
@@ -6787,12 +6782,14 @@ text-align: right;
     padding: 0px;
     transition: border-color 0.15s ease;
 }
+.biography-button-close-1:hover,
 .biography-button-1:hover {
     border-top-color: #8a55f0;
     border-left-color: #8a55f0;
     border-right-color: #ffffff;
     border-bottom-color: #ffffff;
 }
+.biography-button-close-2,
 .biography-button-2 {
     display: flex;
     width: 100%;
@@ -6810,6 +6807,7 @@ text-align: right;
     padding: 10px;
     transition: border-color 0.15s ease;
 }
+.biography-button-close-2:hover,
 .biography-button-2:hover {
     border-top-color: #b388ff;
     border-left-color: #b388ff;
@@ -6817,6 +6815,7 @@ text-align: right;
     border-bottom-color: #e6ccff;
 }
 /* BOTÓN CERRAR - TEXT */
+.biography-button-close-text,
 .biography-button-text {
     display: block;
     font-family: 'Orbitron', sans-serif;
@@ -6832,6 +6831,7 @@ text-align: right;
     cursor: pointer;
     transition: filter 0.15s ease;
 }
+.biography-button-close-text:hover,
 .biography-button-text:hover {
     filter: brightness(1.1);
 }
@@ -7035,6 +7035,7 @@ text-align: right;
     padding: 0px;
 }
 /* NOTIFICACIÓN - BOTÓN PERMANECER */
+.biography-notification-button-stay-1,
 .biography-notification-button-1 {
     display: block;
     width: fit-content;
@@ -7050,12 +7051,14 @@ text-align: right;
     padding: 0px;
     transition: border-color 0.15s ease;
 }
+.biography-notification-button-stay-1:hover,
 .biography-notification-button-1:hover {
     border-top-color: #8a55f0;
     border-left-color: #8a55f0;
     border-right-color: #ffffff;
     border-bottom-color: #ffffff;
 }
+.biography-notification-button-stay-2,
 .biography-notification-button-2 {
     display: block;
     width: fit-content;
@@ -7071,6 +7074,7 @@ text-align: right;
     padding: 10px 20px;
     transition: border-color 0.15s ease;
 }
+.biography-notification-button-stay-2:hover,
 .biography-notification-button-2:hover {
     border-top-color: #b388ff;
     border-left-color: #b388ff;
@@ -7078,6 +7082,7 @@ text-align: right;
     border-bottom-color: #e6ccff;
 }
 /* NOTIFICACIÓN - BOTÓN PERMANECER - TEXT */
+.biography-notification-button-stay-text,
 .biography-notification-button-text {
     display: block;
     font-family: 'Orbitron', sans-serif;
@@ -7093,6 +7098,7 @@ text-align: right;
     cursor: pointer;
     transition: filter 0.15s ease;
 }
+.biography-notification-button-stay-text:hover,
 .biography-notification-button-text:hover {
     filter: brightness(1.1);
 }
@@ -7107,8 +7113,8 @@ text-align: right;
 .biography-notification-bar-mobile { display: none; }
 .biography-notification-information { display: block; }
 .biography-notification-information-mobile { display: none; }
-.biography-notification-button-2 { display: block; }
-.biography-notification-button-2-mobile { display: none; }
+.biography-notification-button-stay-2 { display: block; }
+.biography-notification-button-stay-2-mobile { display: none; }
 /* ======================================
    RESPONSIVE: BIOGRAPHY
 ====================================== */
@@ -7170,6 +7176,7 @@ text-align: right;
         text-decoration: none;
     }
     /* BOTÓN CERRAR */
+    .biography-button-close-1-mobile,
     .biography-button-1-mobile {
         position: relative;
         display: flex;
@@ -7188,12 +7195,14 @@ text-align: right;
         padding: 0px;
         transition: border-color 0.15s ease;
     }
+    .biography-button-close-1-mobile:hover,
     .biography-button-1-mobile:hover {
         border-top-color: #8a55f0;
         border-left-color: #8a55f0;
         border-right-color: #ffffff;
         border-bottom-color: #ffffff;
     }
+    .biography-button-close-2-mobile,
     .biography-button-2-mobile {
         position: relative;
         display: flex;
@@ -7202,7 +7211,7 @@ text-align: right;
         box-sizing: border-box;
         justify-content: center;
         align-items: center;
-        background: #d0aaff;
+        background: #d0aaff !important;
         border-top: 2px solid #e6ccff;
         border-left: 2px solid #e6ccff;
         border-right: 2px solid #b388ff;
@@ -7212,6 +7221,7 @@ text-align: right;
         padding: 10px;
         transition: border-color 0.15s ease;
     }
+    .biography-button-close-2-mobile:hover,
     .biography-button-2-mobile:hover {
         border-top-color: #b388ff;
         border-left-color: #b388ff;
@@ -7219,6 +7229,7 @@ text-align: right;
         border-bottom-color: #e6ccff;
     }
     /* BOTÓN CERRAR - TEXT */
+    .biography-button-close-text-mobile,
     .biography-button-text-mobile {
         display: block;
         font-family: 'Orbitron', sans-serif;
@@ -7231,8 +7242,10 @@ text-align: right;
         line-height: 1;
         margin: 0px;
         padding: 0px;
+        cursor: pointer;
         transition: filter 0.15s ease;
     }
+    .biography-button-close-text-mobile:hover,
     .biography-button-text-mobile:hover {
         filter: brightness(1.1);
     }
@@ -7423,6 +7436,7 @@ text-align: right;
         padding: 0px;
     }
     /* NOTIFICACIÓN - BOTÓN - PERMANECER */
+    .biography-notification-button-stay-1-mobile,
     .biography-notification-button-1-mobile {
         display: block;
         width: fit-content;
@@ -7438,12 +7452,14 @@ text-align: right;
         padding: 0px;
         transition: border-color 0.15s ease;
     }
+    .biography-notification-button-stay-1-mobile:hover,
     .biography-notification-button-1-mobile:hover {
         border-top-color: #8a55f0;
         border-left-color: #8a55f0;
         border-right-color: #ffffff;
         border-bottom-color: #ffffff;
     }
+    .biography-notification-button-stay-2-mobile,
     .biography-notification-button-2-mobile {
         display: block;
         width: fit-content;
@@ -7459,6 +7475,7 @@ text-align: right;
         padding: 10px 20px;
         transition: border-color 0.15s ease;
     }
+    .biography-notification-button-stay-2-mobile:hover,
     .biography-notification-button-2-mobile:hover {
         border-top-color: #b388ff;
         border-left-color: #b388ff;
@@ -7466,6 +7483,7 @@ text-align: right;
         border-bottom-color: #e6ccff;
     }
     /* NOTIFICACIÓN - BOTÓN PERMANECER - TEXT */
+    .biography-notification-button-stay-text-mobile,
     .biography-notification-button-text-mobile {
         display: block;
         font-family: 'Orbitron', sans-serif;
@@ -7481,6 +7499,7 @@ text-align: right;
         cursor: pointer;
         transition: filter 0.15s ease;
     }
+    .biography-notification-button-stay-text-mobile:hover,
     .biography-notification-button-text-mobile:hover {
         filter: brightness(1.1);
     }
@@ -7495,8 +7514,8 @@ text-align: right;
     .biography-notification-bar-mobile { display: block; }
     .biography-notification-information { display: none; }
     .biography-notification-information-mobile { display: block; }
-    .biography-notification-button-2 { display: none; }
-    .biography-notification-button-2-mobile { display: block; }
+    .biography-notification-button-stay-2 { display: none; }
+    .biography-notification-button-stay-2-mobile { display: block; }
 }
 @media (max-width: 360px) {
     .biography-title-mobile { font-size: 1.5rem; }
@@ -7505,6 +7524,28 @@ text-align: right;
     .biography-title-mobile { font-size: 1.3rem; }
     .biography-text-mobile { font-size: 0.8rem; }
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 /* ======================================
