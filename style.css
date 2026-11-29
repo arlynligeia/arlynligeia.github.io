@@ -3238,6 +3238,7 @@ body.is-section .logo {
         border-right-color: #e6ccff;
         border-bottom-color: #e6ccff;
     }
+    /* BOTÓN WORK WITH US - TEXT */
     .letsworktogether-button-workwithus-text-mobile {
         display: block;
         font-family: 'Orbitron', sans-serif;
@@ -3249,7 +3250,7 @@ body.is-section .logo {
         text-align: center;
         line-height: 1;
         margin: 0px;
-        padding: 10px 20px;
+        padding: 0px;
         cursor: pointer;
         transition: filter 0.15s ease;      
     }
@@ -3257,8 +3258,7 @@ body.is-section .logo {
         filter: brightness(1.1);
     }   
     /* SEPARADOR */
-    .letsworktogether-divider-mobile,
-    .letsworktogether-window-divider-mobile {
+    .letsworktogether-divider-mobile {
         display: flex;
         width: 100%;
         box-sizing: border-box;
@@ -3269,7 +3269,45 @@ body.is-section .logo {
         padding: 0px;
     }
     .letsworktogether-divider-mobile::before,
-    .letsworktogether-divider-mobile::after,
+    .letsworktogether-divider-mobile::after {
+        content: "";
+        flex: 1;
+        height: 2px;
+        border-radius: 2px;
+    }
+    .letsworktogether-divider-mobile::before {
+        background: linear-gradient(90deg, transparent, #00FFFF);
+        box-shadow: 0 0 8px rgba(0, 255, 255, .6);
+    }
+    .letsworktogether-divider-mobile::after {
+        background: linear-gradient(90deg, #ff00a9, transparent);
+        box-shadow: 0 0 8px rgba(255, 0, 169, .6);
+    }
+    .letsworktogether-star-mobile {
+        position: relative;
+        flex: 0 0 auto;
+        width: 28px;
+        height: 28px;
+        filter: drop-shadow(0 0 6px #00FFFF) drop-shadow(0 0 10px #ff00a9);
+    }
+    .letsworktogether-star-mobile::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: #00FFFF;
+        clip-path: polygon(50% 0%, 59% 41%, 100% 50%, 59% 59%, 50% 100%, 41% 59%, 0% 50%, 41% 41%);
+    }    
+    /* VENTANA - SEPARADOR */
+    .letsworktogether-window-divider-mobile {
+        display: flex;
+        width: 100%;
+        box-sizing: border-box;
+        justify-content: center;
+        align-items: center;
+        gap: 15px;
+        margin: 20px auto;
+        padding: 0px;
+    }
     .letsworktogether-window-divider-mobile::before,
     .letsworktogether-window-divider-mobile::after {
         content: "";
@@ -3277,32 +3315,28 @@ body.is-section .logo {
         height: 2px;
         border-radius: 2px;
     }
-    .letsworktogether-divider-mobile::before,
     .letsworktogether-window-divider-mobile::before {
-        background: linear-gradient(90deg, transparent, #00FFFF);
-        box-shadow: 0 0 8px rgba(0, 255, 255, .6);
+        background: linear-gradient(90deg, transparent, #2a0070);
+        box-shadow: 0 0 8px rgba(42, 0, 112, .6);
     }
-    .letsworktogether-divider-mobile::after,
     .letsworktogether-window-divider-mobile::after {
-        background: linear-gradient(90deg, #ff00a9, transparent);
-        box-shadow: 0 0 8px rgba(255, 0, 169, .6);
+        background: linear-gradient(90deg, #2a0070, transparent);
+        box-shadow: 0 0 8px rgba(42, 0, 112, .6);
     }
-    .letsworktogether-star-mobile,
     .letsworktogether-window-star-mobile {
         position: relative;
         flex: 0 0 auto;
         width: 28px;
         height: 28px;
-        filter: drop-shadow(0 0 6px #00FFFF) drop-shadow(0 0 10px #ff00a9);
+        filter: drop-shadow(0 0 6px #2a0070) drop-shadow(0 0 10px #2a0070);
     }
-    .letsworktogether-star-mobile::before,
     .letsworktogether-window-star-mobile::before {
         content: "";
         position: absolute;
         inset: 0;
-        background: #00FFFF;
+        background: #2a0070;
         clip-path: polygon(50% 0%, 59% 41%, 100% 50%, 59% 59%, 50% 100%, 41% 59%, 0% 50%, 41% 41%);
-    }    
+    }
      /* IMAGEN 2 */
     .letsworktogether-image-2-mobile {
         width: 100%;
@@ -3410,8 +3444,8 @@ body.is-section .logo {
     .letsworktogether-window-button-close-1-mobile {
         position: relative;
         display: flex;
-        width: 20px;
-        height: 20px;
+        width: 35px;
+        height: 35px;
         box-sizing: border-box;
         justify-content: center;
         align-items: center;      
@@ -3455,6 +3489,7 @@ body.is-section .logo {
         border-right-color: #e6ccff;
         border-bottom-color: #e6ccff;
     }
+     /* VENTANA - BOTÓN CERRAR - TEXT */
     .letsworktogether-window-button-close-text-mobile {
         display: block;
         font-family: 'Orbitron', sans-serif;
