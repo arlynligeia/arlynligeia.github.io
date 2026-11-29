@@ -3818,6 +3818,9 @@ body.is-section .logo {
 }
 
 
+
+
+
 /* ======================================
    SOCIAL MEDIA CONTENT - PC
 ====================================== */
@@ -4004,6 +4007,7 @@ body.is-section .logo {
     box-sizing: border-box;
     padding: 0px;
 }
+
 .socialmediacontent-box-1 {
     display: flex;
     width: 100%;
@@ -4062,6 +4066,7 @@ body.is-section .logo {
 .socialmediacontent-button-socialmedia-1 {
     display: flex;
     width: 100%;
+    height: 40px;
     box-sizing: border-box;
     justify-content: center;
     align-items: center;
@@ -4084,6 +4089,7 @@ body.is-section .logo {
 .socialmediacontent-button-socialmedia-2 {
     display: flex;
     width: 100%;
+    height: 100%;
     box-sizing: border-box;
     justify-content: center;
     align-items: center;
@@ -4094,7 +4100,7 @@ body.is-section .logo {
     border-bottom: 2px solid #b388ff;
     border-radius: 0px;
     margin: 0px;
-    padding: 0px;
+    padding: 10px 20px;
     transition: border-color 0.15s ease;   
 }
 .socialmediacontent-button-socialmedia-2:hover {
@@ -4105,9 +4111,6 @@ body.is-section .logo {
 }
 /* BOTONES - TIKTOK / YOUTUBE - TEXT */
 .socialmediacontent-button-socialmedia-text {
-    display: flex;
-    width: 100%;
-    height: 40px;
     font-family: 'Orbitron', sans-serif;
     font-size: 1.2rem;
     font-weight: bold;
@@ -4115,19 +4118,21 @@ body.is-section .logo {
     text-decoration: none;
     text-transform: uppercase;
     text-align: center;
-    line-height: 1;
     margin: 0px;
-    padding: 10px 20px;
+    padding: 0px;
     cursor: pointer;
     transition: filter 0.15s ease;    
 }
 .socialmediacontent-button-socialmedia-text:hover {
     filter: brightness(1.1);
 }
+
+
 /* CAJAS */
 .socialmediacontent-box-socialmedia-1 {
     display: flex;
     width: 100%;
+    height: 40px;
     box-sizing: border-box;
     justify-content: center;
     align-items: center;
@@ -4143,6 +4148,7 @@ body.is-section .logo {
 .socialmediacontent-box-socialmedia-2 {
     display: flex;
     width: 100%;
+    height: 100%;
     box-sizing: border-box;
     justify-content: center;
     align-items: center;
@@ -4157,15 +4163,11 @@ body.is-section .logo {
 }
 /* CAJAS - TEXTO */
 .socialmediacontent-text {
-    display: flex;
-    width: 100%;
-    height: 40px;
     font-family: 'Share Tech Mono', monospace;
     font-size: 1.25rem;
     color: black !important;
     text-decoration: none;
     text-align: center;
-    line-height: 1;
     margin: 0px;
     padding: 10px;
 }
