@@ -10420,15 +10420,6 @@ body.is-section .logo {
 }
 
 
-
-
-
-
-
-
-
-
-
 /* ======================================
    VALUES - PC
 ====================================== */
@@ -13280,10 +13271,19 @@ body.is-section .logo {
 }
 
 
+
+
+
+
+
+
+
+
+
+
 /* ======================================
    FILM - PC
 ====================================== */
-/* CONTENEDOR */
 .film-container-1 {
     position: relative;
     width: 850px;
@@ -13320,7 +13320,7 @@ body.is-section .logo {
     border: 4px solid #d0aaff;
     border-radius: 0px;
     margin: 0px;
-    padding: 15px;
+    padding: 20px;   
 }
 /* TÍTULO */
 .film-title {
@@ -13331,16 +13331,16 @@ body.is-section .logo {
     text-decoration: none;
     text-transform: uppercase;
     text-align: left;
-    line-height: 1.6;
+    line-height: 1;
     margin: 0px;
-    padding: 0px;
+    padding: 0px;    
 }
 .film-title a {
     color: #ff00a9 !important;
     text-decoration: none;
 }
 /* BOTÓN CERRAR */
-.film-button-1 {
+.film-button-close-1 {
     display: flex;
     width: 40px;
     height: 40px;
@@ -13355,15 +13355,15 @@ body.is-section .logo {
     border-radius: 0px;
     margin: 0px;
     padding: 0px;
-    transition: border-color 0.15s ease;
+    transition: border-color 0.15s ease;    
 }
-.film-button-1:hover {
+.film-button-close-1:hover {
     border-top-color:    #8a55f0;
     border-left-color:   #8a55f0;
     border-right-color:  #ffffff;
     border-bottom-color: #ffffff;
 }
-.film-button-2 {
+.film-button-close-2 {
     display: flex;
     width: 100%;
     height: 100%;
@@ -13378,16 +13378,16 @@ body.is-section .logo {
     border-radius: 0px;
     margin: 0px;
     padding: 10px;
-    transition: border-color 0.15s ease;
+    transition: border-color 0.15s ease;    
 }
-.film-button-2:hover {
+.film-button-close-2:hover {
     border-top-color:    #b388ff;
     border-left-color:   #b388ff;
     border-right-color:  #e6ccff;
     border-bottom-color: #e6ccff;
 }
 /* BOTÓN - CERRAR - TEXTO */
-.film-button-text {
+.film-button-close-text {
     display: block;
     font-family: 'Orbitron', sans-serif;
     font-size: 1.2rem;
@@ -13395,10 +13395,12 @@ body.is-section .logo {
     text-decoration: none;
     text-transform: uppercase;
     line-height: 1;
+    margin: 0px;
+    padding: 0px;    
     cursor: pointer;
-    transition: filter 0.15s ease;
+    transition: filter 0.15s ease;    
 }
-.film-button-text:hover {
+.film-button-close-text:hover {
     filter: brightness(1.1);
 }
 /* CONTENEDOR */
@@ -13464,7 +13466,7 @@ body.is-section .logo {
     padding: 0px;
     opacity: 0;
     pointer-events: none;
-    transition: opacity 0.3s ease, transform 0.3s ease;
+    transition: opacity 0.3s ease, transform 0.3s ease;    
 }
 .film-notification-1.show {
     opacity: 1;
@@ -13495,7 +13497,7 @@ body.is-section .logo {
     border: 4px solid #d0aaff;
     border-radius: 0px;
     margin: 0px;
-    padding: 4px 12px;
+    padding: 10px;
 }
 /* NOTIFICACIÓN - TÍTULO */
 .film-notification-title {
@@ -13506,7 +13508,7 @@ body.is-section .logo {
     text-decoration: none;
     text-transform: uppercase;
     text-align: left;
-    line-height: 1.4;
+    line-height: 1;
     margin: 0px;
     padding: 0px;
 }
@@ -13555,11 +13557,10 @@ body.is-section .logo {
     padding: 0px;
 }
 /* NOTIFICACIÓN - BOTÓN PERMANECER */
-.film-notification-button-1 {
-    display: flex;
+.film-notification-button-stay-1 {
+    display: block;
     width: fit-content;
     box-sizing: border-box;
-    justify-content: center;
     align-items: center;
     background: transparent !important;
     border-top:    2px solid #ffffff;
@@ -13571,18 +13572,16 @@ body.is-section .logo {
     padding: 0px;
     transition: border-color 0.15s ease;
 }
-.film-notification-button-1:hover {
+.film-notification-button-stay-1:hover {
     border-top-color:    #8a55f0;
     border-left-color:   #8a55f0;
     border-right-color:  #ffffff;
     border-bottom-color: #ffffff;
 }
-.film-notification-button-2 {
-    display: flex;
-    width: 100%;
-    height: 100%;
+.film-notification-button-stay-2 {
+    display: block;
+    width: fit-content;
     box-sizing: border-box;
-    justify-content: center;
     align-items: center;
     background: #d0aaff !important;
     border-top:    2px solid #e6ccff;
@@ -13594,25 +13593,29 @@ body.is-section .logo {
     padding: 10px 20px;
     transition: border-color 0.15s ease;
 }
-.film-notification-button-2:hover {
+.film-notification-button-stay-2:hover {
     border-top-color:    #b388ff;
     border-left-color:   #b388ff;
     border-right-color:  #e6ccff;
     border-bottom-color: #e6ccff;
 }
 /* NOTIFICACIÓN - BOTÓN PERMANECER - TEXTO */
-.film-notification-button-text {
+.film-notification-button-stay-text {
     display: block;
     font-family: 'Orbitron', sans-serif;
     font-size: 1.2rem;
+    font-weight: bold;
     color: #2a0070 !important;
     text-decoration: none;
     text-transform: uppercase;
+    text-align: center;
     line-height: 1;
+    margin: 0px;
+    padding: 0px;    
     cursor: pointer;
     transition: filter 0.15s ease;
 }
-.film-notification-button-text:hover {
+.film-notification-button-stay-text:hover {
     filter: brightness(1.1);
 }
 /* ======================================
@@ -13626,13 +13629,12 @@ body.is-section .logo {
 .film-notification-bar-mobile { display: none; }
 .film-notification-information { display: block; }
 .film-notification-information-mobile { display: none; }
-.film-notification-button-2 { display: block; }
-.film-notification-button-2-mobile { display: none; }
+.film-notification-button-stay-2 { display: block; }
+.film-notification-button-stay-2-mobile { display: none; }
 /* ======================================
-   FILM - RESPONSIVE
+   RESPONSIVE: FILM
 ====================================== */
 @media (max-width: 600px) {
-    /* CONTENEDOR */
     .film-container-1-mobile {
         position: relative;
         width: 90%;
@@ -13643,7 +13645,7 @@ body.is-section .logo {
         border-right:  2px solid #8a55f0;
         border-bottom: 2px solid #8a55f0;
         border-radius: 0px;
-        margin: 80px auto 40px auto;
+        margin: 40px auto 40px auto;
         padding: 0px;
     }
     .film-container-2-mobile {
@@ -13657,15 +13659,15 @@ body.is-section .logo {
         border-bottom: 2px solid #b388ff;
         border-radius: 0px;
         margin: 0px;
-        padding: 0px;
+        padding: 0px;       
     }
     /* BARRA */
     .film-bar-mobile {
         display: flex;
-        justify-content: space-between;
-        align-items: center;
         width: 100%;
         box-sizing: border-box;
+        justify-content: space-between;
+        align-items: center;
         background: #2a0070 !important;
         border: 4px solid #d0aaff;
         border-radius: 0px;
@@ -13681,16 +13683,16 @@ body.is-section .logo {
         text-decoration: none;
         text-transform: uppercase;
         text-align: left;
-        line-height: 1.3;
+        line-height: 1;
         margin: 0px;
-        padding: 0px;
+        padding: 0px;        
     }
     .film-title-mobile a {
         color: #ff00a9 !important;
         text-decoration: none;
     }
     /* BOTÓN CERRAR */
-    .film-button-1-mobile {
+    .film-button-close-1-mobile {
         position: relative;
         display: flex;
         width: 35px;
@@ -13708,13 +13710,13 @@ body.is-section .logo {
         padding: 0px;
         transition: border-color 0.15s ease;
     }
-    .film-button-1-mobile:hover {
+    .film-button-close-1-mobile:hover {
         border-top-color:    #8a55f0;
         border-left-color:   #8a55f0;
         border-right-color:  #ffffff;
         border-bottom-color: #ffffff;
     }
-    .film-button-2-mobile {
+    .film-button-close-2-mobile {
         position: relative;
         display: flex;
         width: 100%;
@@ -13722,7 +13724,7 @@ body.is-section .logo {
         box-sizing: border-box;
         justify-content: center;
         align-items: center;
-        background: #d0aaff;
+        background: #d0aaff !important;
         border-top:    2px solid #e6ccff;
         border-left:   2px solid #e6ccff;
         border-right:  2px solid #b388ff;
@@ -13732,24 +13734,28 @@ body.is-section .logo {
         padding: 10px;
         transition: border-color 0.15s ease;
     }
-    .film-button-2-mobile:hover {
+    .film-button-close-2-mobile:hover {
         border-top-color:    #b388ff;
         border-left-color:   #b388ff;
         border-right-color:  #e6ccff;
         border-bottom-color: #e6ccff;
     }
     /* BOTÓN CERRAR - TEXTO */
-    .film-button-text-mobile {
+    .film-button-close-text-mobile {
         display: block;
         font-family: 'Orbitron', sans-serif;
         font-size: 1rem;
+        font-weight: bold;
         color: #2a0070 !important;
         text-decoration: none;
         text-transform: uppercase;
+        text-align: center;
         line-height: 1;
+        margin: 0px;
+        padding: 0px;        
         transition: filter 0.15s ease;
     }
-    .film-button-text-mobile:hover {
+    .film-button-close-text-mobile:hover {
         filter: brightness(1.1);
     }
     /* CONTENEDOR */
@@ -13788,10 +13794,10 @@ body.is-section .logo {
         font-size: 1.05rem;
         color: #00FF00 !important;
         text-decoration: none;
-        line-height: 1.5;
         text-align: left;
+        line-height: 1.5;
         margin: 0 0 10px 0;
-        padding: 0px;
+        padding: 0px;      
     }
     .film-text-end-mobile {
         margin-bottom: 0px;
@@ -13846,7 +13852,7 @@ body.is-section .logo {
         border: 4px solid #d0aaff;
         border-radius: 0px;
         margin: 0px;
-        padding: 4px 12px;
+        padding: 10px;
     }
     /* NOTIFICACIÓN - TÍTULO */
     .film-notification-title-mobile {
@@ -13857,8 +13863,9 @@ body.is-section .logo {
         text-decoration: none;
         text-transform: uppercase;
         text-align: left;
-        line-height: 1.4;
-        margin: 0;
+        line-height: 1;
+        margin: 0px;
+        padding: 0px;
     }
     .film-notification-title-mobile a {
         color: #2a0070 !important;
@@ -13901,15 +13908,14 @@ body.is-section .logo {
         text-transform: uppercase;
         text-align: center;
         line-height: 1.5;
-        margin: 0 0 15px 0;
+        margin: 0 0 10px 0;
         padding: 0px;
     }
     /* NOTIFICACIÓN - BOTÓN PERMANECER */
-    .film-notification-button-1-mobile {
-        display: flex;
+    .film-notification-button-stay-1-mobile {
+        display: block;
         width: fit-content;
         box-sizing: border-box;
-        justify-content: center;
         align-items: center;
         background: transparent !important;
         border-top:    2px solid #ffffff;
@@ -13917,22 +13923,20 @@ body.is-section .logo {
         border-right:  2px solid #8a55f0;
         border-bottom: 2px solid #8a55f0;
         border-radius: 0px;
-        margin: 0 auto;
-        padding: 0;
+        margin: 0px auto;
+        padding: 0px;
         transition: border-color 0.15s ease;
     }
-    .film-notification-button-1-mobile:hover {
+    .film-notification-button-stay-1-mobile:hover {
         border-top-color:    #8a55f0;
         border-left-color:   #8a55f0;
         border-right-color:  #ffffff;
         border-bottom-color: #ffffff;
     }
-    .film-notification-button-2-mobile {
-        display: flex;
-        width: 100%;
-        height: 100%;
+    .film-notification-button-stay-2-mobile {
+        display: block;
+        width: fit-content;
         box-sizing: border-box;
-        justify-content: center;
         align-items: center;
         background: #d0aaff !important;
         border-top:    2px solid #e6ccff;
@@ -13940,28 +13944,33 @@ body.is-section .logo {
         border-right:  2px solid #b388ff;
         border-bottom: 2px solid #b388ff;
         border-radius: 0px;
-        margin: 0;
+        margin: 0px;
         padding: 10px 20px;
         transition: border-color 0.15s ease;
     }
-    .film-notification-button-2-mobile:hover {
+    .film-notification-button-stay-2-mobile:hover {
         border-top-color:    #b388ff;
         border-left-color:   #b388ff;
         border-right-color:  #e6ccff;
         border-bottom-color: #e6ccff;
     }
     /* NOTIFICACIÓN - BOTÓN PERMANECER -TEXTO */
-    .film-notification-button-text-mobile {
+    .film-notification-button-stay-text-mobile {
         display: block;
         font-family: 'Orbitron', sans-serif;
         font-size: 1rem;
+        font-weight: bold;     
         color: #2a0070 !important;
+        text-decoration: none;
         text-transform: uppercase;
+        text-align: center;
         line-height: 1;
+        margin: 0px;
+        padding: 0px;        
         cursor: pointer;
         transition: filter 0.15s ease;
     }
-    .film-notification-button-text-mobile:hover {
+    .film-notification-button-stay-text-mobile:hover {
         filter: brightness(1.1);
     }
 /* ======================================
@@ -13975,8 +13984,8 @@ body.is-section .logo {
 .film-notification-bar-mobile { display: block; }
 .film-notification-information { display: none; }
 .film-notification-information-mobile { display: block; }
-.film-notification-button-2 { display: none; }
-.film-notification-button-2-mobile { display: block; }
+.film-notification-button-stay-2 { display: none; }
+.film-notification-button-stay-2-mobile { display: block; }
 }
 @media (max-width: 360px) {
     .film-title-mobile { font-size: 1.5rem; }
@@ -13990,7 +13999,6 @@ body.is-section .logo {
 /* ======================================
    MUSIC - PC
 ====================================== */
-/* CONTENEDOR */
 .music-container-1 {
     position: relative;
     width: 850px;
@@ -14027,7 +14035,7 @@ body.is-section .logo {
     border: 4px solid #d0aaff;
     border-radius: 0px;
     margin: 0px;
-    padding: 15px;
+    padding: 20px;   
 }
 /* TÍTULO */
 .music-title {
@@ -14038,16 +14046,16 @@ body.is-section .logo {
     text-decoration: none;
     text-transform: uppercase;
     text-align: left;
-    line-height: 1.6;
+    line-height: 1;
     margin: 0px;
-    padding: 0px;
+    padding: 0px;    
 }
 .music-title a {
     color: #ff00a9 !important;
     text-decoration: none;
 }
 /* BOTÓN CERRAR */
-.music-button-1 {
+.music-button-close-1 {
     display: flex;
     width: 40px;
     height: 40px;
@@ -14062,15 +14070,15 @@ body.is-section .logo {
     border-radius: 0px;
     margin: 0px;
     padding: 0px;
-    transition: border-color 0.15s ease;
+    transition: border-color 0.15s ease;    
 }
-.music-button-1:hover {
+.music-button-close-1:hover {
     border-top-color:    #8a55f0;
     border-left-color:   #8a55f0;
     border-right-color:  #ffffff;
     border-bottom-color: #ffffff;
 }
-.music-button-2 {
+.music-button-close-2 {
     display: flex;
     width: 100%;
     height: 100%;
@@ -14085,16 +14093,16 @@ body.is-section .logo {
     border-radius: 0px;
     margin: 0px;
     padding: 10px;
-    transition: border-color 0.15s ease;
+    transition: border-color 0.15s ease;    
 }
-.music-button-2:hover {
+.music-button-close-2:hover {
     border-top-color:    #b388ff;
     border-left-color:   #b388ff;
     border-right-color:  #e6ccff;
     border-bottom-color: #e6ccff;
 }
 /* BOTÓN - CERRAR - TEXTO */
-.music-button-text {
+.music-button-close-text {
     display: block;
     font-family: 'Orbitron', sans-serif;
     font-size: 1.2rem;
@@ -14102,10 +14110,12 @@ body.is-section .logo {
     text-decoration: none;
     text-transform: uppercase;
     line-height: 1;
+    margin: 0px;
+    padding: 0px;    
     cursor: pointer;
-    transition: filter 0.15s ease;
+    transition: filter 0.15s ease;    
 }
-.music-button-text:hover {
+.music-button-close-text:hover {
     filter: brightness(1.1);
 }
 /* CONTENEDOR */
@@ -14171,7 +14181,7 @@ body.is-section .logo {
     padding: 0px;
     opacity: 0;
     pointer-events: none;
-    transition: opacity 0.3s ease, transform 0.3s ease;
+    transition: opacity 0.3s ease, transform 0.3s ease;    
 }
 .music-notification-1.show {
     opacity: 1;
@@ -14202,7 +14212,7 @@ body.is-section .logo {
     border: 4px solid #d0aaff;
     border-radius: 0px;
     margin: 0px;
-    padding: 4px 12px;
+    padding: 10px;
 }
 /* NOTIFICACIÓN - TÍTULO */
 .music-notification-title {
@@ -14213,7 +14223,7 @@ body.is-section .logo {
     text-decoration: none;
     text-transform: uppercase;
     text-align: left;
-    line-height: 1.4;
+    line-height: 1;
     margin: 0px;
     padding: 0px;
 }
@@ -14262,11 +14272,10 @@ body.is-section .logo {
     padding: 0px;
 }
 /* NOTIFICACIÓN - BOTÓN PERMANECER */
-.music-notification-button-1 {
-    display: flex;
+.music-notification-button-stay-1 {
+    display: block;
     width: fit-content;
     box-sizing: border-box;
-    justify-content: center;
     align-items: center;
     background: transparent !important;
     border-top:    2px solid #ffffff;
@@ -14278,18 +14287,16 @@ body.is-section .logo {
     padding: 0px;
     transition: border-color 0.15s ease;
 }
-.music-notification-button-1:hover {
+.music-notification-button-stay-1:hover {
     border-top-color:    #8a55f0;
     border-left-color:   #8a55f0;
     border-right-color:  #ffffff;
     border-bottom-color: #ffffff;
 }
-.music-notification-button-2 {
-    display: flex;
-    width: 100%;
-    height: 100%;
+.music-notification-button-stay-2 {
+    display: block;
+    width: fit-content;
     box-sizing: border-box;
-    justify-content: center;
     align-items: center;
     background: #d0aaff !important;
     border-top:    2px solid #e6ccff;
@@ -14301,25 +14308,29 @@ body.is-section .logo {
     padding: 10px 20px;
     transition: border-color 0.15s ease;
 }
-.music-notification-button-2:hover {
+.music-notification-button-stay-2:hover {
     border-top-color:    #b388ff;
     border-left-color:   #b388ff;
     border-right-color:  #e6ccff;
     border-bottom-color: #e6ccff;
 }
 /* NOTIFICACIÓN - BOTÓN PERMANECER - TEXTO */
-.music-notification-button-text {
+.music-notification-button-stay-text {
     display: block;
     font-family: 'Orbitron', sans-serif;
     font-size: 1.2rem;
+    font-weight: bold;
     color: #2a0070 !important;
     text-decoration: none;
     text-transform: uppercase;
+    text-align: center;
     line-height: 1;
+    margin: 0px;
+    padding: 0px;    
     cursor: pointer;
     transition: filter 0.15s ease;
 }
-.music-notification-button-text:hover {
+.music-notification-button-stay-text:hover {
     filter: brightness(1.1);
 }
 /* ======================================
@@ -14333,13 +14344,12 @@ body.is-section .logo {
 .music-notification-bar-mobile { display: none; }
 .music-notification-information { display: block; }
 .music-notification-information-mobile { display: none; }
-.music-notification-button-2 { display: block; }
-.music-notification-button-2-mobile { display: none; }
+.music-notification-button-stay-2 { display: block; }
+.music-notification-button-stay-2-mobile { display: none; }
 /* ======================================
-   MUSIC - RESPONSIVE
+   RESPONSIVE: MUSIC
 ====================================== */
 @media (max-width: 600px) {
-    /* CONTENEDOR */
     .music-container-1-mobile {
         position: relative;
         width: 90%;
@@ -14350,7 +14360,7 @@ body.is-section .logo {
         border-right:  2px solid #8a55f0;
         border-bottom: 2px solid #8a55f0;
         border-radius: 0px;
-        margin: 80px auto 40px auto;
+        margin: 40px auto 40px auto;
         padding: 0px;
     }
     .music-container-2-mobile {
@@ -14364,15 +14374,15 @@ body.is-section .logo {
         border-bottom: 2px solid #b388ff;
         border-radius: 0px;
         margin: 0px;
-        padding: 0px;
+        padding: 0px;       
     }
     /* BARRA */
     .music-bar-mobile {
         display: flex;
-        justify-content: space-between;
-        align-items: center;
         width: 100%;
         box-sizing: border-box;
+        justify-content: space-between;
+        align-items: center;
         background: #2a0070 !important;
         border: 4px solid #d0aaff;
         border-radius: 0px;
@@ -14388,16 +14398,16 @@ body.is-section .logo {
         text-decoration: none;
         text-transform: uppercase;
         text-align: left;
-        line-height: 1.3;
+        line-height: 1;
         margin: 0px;
-        padding: 0px;
+        padding: 0px;        
     }
     .music-title-mobile a {
         color: #ff00a9 !important;
         text-decoration: none;
     }
     /* BOTÓN CERRAR */
-    .music-button-1-mobile {
+    .music-button-close-1-mobile {
         position: relative;
         display: flex;
         width: 35px;
@@ -14415,13 +14425,13 @@ body.is-section .logo {
         padding: 0px;
         transition: border-color 0.15s ease;
     }
-    .music-button-1-mobile:hover {
+    .music-button-close-1-mobile:hover {
         border-top-color:    #8a55f0;
         border-left-color:   #8a55f0;
         border-right-color:  #ffffff;
         border-bottom-color: #ffffff;
     }
-    .music-button-2-mobile {
+    .music-button-close-2-mobile {
         position: relative;
         display: flex;
         width: 100%;
@@ -14429,7 +14439,7 @@ body.is-section .logo {
         box-sizing: border-box;
         justify-content: center;
         align-items: center;
-        background: #d0aaff;
+        background: #d0aaff !important;
         border-top:    2px solid #e6ccff;
         border-left:   2px solid #e6ccff;
         border-right:  2px solid #b388ff;
@@ -14439,24 +14449,28 @@ body.is-section .logo {
         padding: 10px;
         transition: border-color 0.15s ease;
     }
-    .music-button-2-mobile:hover {
+    .music-button-close-2-mobile:hover {
         border-top-color:    #b388ff;
         border-left-color:   #b388ff;
         border-right-color:  #e6ccff;
         border-bottom-color: #e6ccff;
     }
     /* BOTÓN CERRAR - TEXTO */
-    .music-button-text-mobile {
+    .music-button-close-text-mobile {
         display: block;
         font-family: 'Orbitron', sans-serif;
         font-size: 1rem;
+        font-weight: bold;
         color: #2a0070 !important;
         text-decoration: none;
         text-transform: uppercase;
+        text-align: center;
         line-height: 1;
+        margin: 0px;
+        padding: 0px;        
         transition: filter 0.15s ease;
     }
-    .music-button-text-mobile:hover {
+    .music-button-close-text-mobile:hover {
         filter: brightness(1.1);
     }
     /* CONTENEDOR */
@@ -14495,10 +14509,10 @@ body.is-section .logo {
         font-size: 1.05rem;
         color: #00FF00 !important;
         text-decoration: none;
-        line-height: 1.5;
         text-align: left;
+        line-height: 1.5;
         margin: 0 0 10px 0;
-        padding: 0px;
+        padding: 0px;      
     }
     .music-text-end-mobile {
         margin-bottom: 0px;
@@ -14553,7 +14567,7 @@ body.is-section .logo {
         border: 4px solid #d0aaff;
         border-radius: 0px;
         margin: 0px;
-        padding: 4px 12px;
+        padding: 10px;
     }
     /* NOTIFICACIÓN - TÍTULO */
     .music-notification-title-mobile {
@@ -14564,8 +14578,9 @@ body.is-section .logo {
         text-decoration: none;
         text-transform: uppercase;
         text-align: left;
-        line-height: 1.4;
-        margin: 0;
+        line-height: 1;
+        margin: 0px;
+        padding: 0px;
     }
     .music-notification-title-mobile a {
         color: #2a0070 !important;
@@ -14608,15 +14623,14 @@ body.is-section .logo {
         text-transform: uppercase;
         text-align: center;
         line-height: 1.5;
-        margin: 0 0 15px 0;
+        margin: 0 0 10px 0;
         padding: 0px;
     }
     /* NOTIFICACIÓN - BOTÓN PERMANECER */
-    .music-notification-button-1-mobile {
-        display: flex;
+    .music-notification-button-stay-1-mobile {
+        display: block;
         width: fit-content;
         box-sizing: border-box;
-        justify-content: center;
         align-items: center;
         background: transparent !important;
         border-top:    2px solid #ffffff;
@@ -14624,22 +14638,20 @@ body.is-section .logo {
         border-right:  2px solid #8a55f0;
         border-bottom: 2px solid #8a55f0;
         border-radius: 0px;
-        margin: 0 auto;
-        padding: 0;
+        margin: 0px auto;
+        padding: 0px;
         transition: border-color 0.15s ease;
     }
-    .music-notification-button-1-mobile:hover {
+    .music-notification-button-stay-1-mobile:hover {
         border-top-color:    #8a55f0;
         border-left-color:   #8a55f0;
         border-right-color:  #ffffff;
         border-bottom-color: #ffffff;
     }
-    .music-notification-button-2-mobile {
-        display: flex;
-        width: 100%;
-        height: 100%;
+    .music-notification-button-stay-2-mobile {
+        display: block;
+        width: fit-content;
         box-sizing: border-box;
-        justify-content: center;
         align-items: center;
         background: #d0aaff !important;
         border-top:    2px solid #e6ccff;
@@ -14647,28 +14659,33 @@ body.is-section .logo {
         border-right:  2px solid #b388ff;
         border-bottom: 2px solid #b388ff;
         border-radius: 0px;
-        margin: 0;
+        margin: 0px;
         padding: 10px 20px;
         transition: border-color 0.15s ease;
     }
-    .music-notification-button-2-mobile:hover {
+    .music-notification-button-stay-2-mobile:hover {
         border-top-color:    #b388ff;
         border-left-color:   #b388ff;
         border-right-color:  #e6ccff;
         border-bottom-color: #e6ccff;
     }
     /* NOTIFICACIÓN - BOTÓN PERMANECER -TEXTO */
-    .music-notification-button-text-mobile {
+    .music-notification-button-stay-text-mobile {
         display: block;
         font-family: 'Orbitron', sans-serif;
         font-size: 1rem;
+        font-weight: bold;     
         color: #2a0070 !important;
+        text-decoration: none;
         text-transform: uppercase;
+        text-align: center;
         line-height: 1;
+        margin: 0px;
+        padding: 0px;        
         cursor: pointer;
         transition: filter 0.15s ease;
     }
-    .music-notification-button-text-mobile:hover {
+    .music-notification-button-stay-text-mobile:hover {
         filter: brightness(1.1);
     }
 /* ======================================
@@ -14682,8 +14699,8 @@ body.is-section .logo {
 .music-notification-bar-mobile { display: block; }
 .music-notification-information { display: none; }
 .music-notification-information-mobile { display: block; }
-.music-notification-button-2 { display: none; }
-.music-notification-button-2-mobile { display: block; }
+.music-notification-button-stay-2 { display: none; }
+.music-notification-button-stay-2-mobile { display: block; }
 }
 @media (max-width: 360px) {
     .music-title-mobile { font-size: 1.5rem; }
@@ -14697,7 +14714,6 @@ body.is-section .logo {
 /* ======================================
    FASHION - PC
 ====================================== */
-/* CONTENEDOR */
 .fashion-container-1 {
     position: relative;
     width: 850px;
@@ -14734,7 +14750,7 @@ body.is-section .logo {
     border: 4px solid #d0aaff;
     border-radius: 0px;
     margin: 0px;
-    padding: 15px;
+    padding: 20px;   
 }
 /* TÍTULO */
 .fashion-title {
@@ -14745,16 +14761,16 @@ body.is-section .logo {
     text-decoration: none;
     text-transform: uppercase;
     text-align: left;
-    line-height: 1.6;
+    line-height: 1;
     margin: 0px;
-    padding: 0px;
+    padding: 0px;    
 }
 .fashion-title a {
     color: #ff00a9 !important;
     text-decoration: none;
 }
 /* BOTÓN CERRAR */
-.fashion-button-1 {
+.fashion-button-close-1 {
     display: flex;
     width: 40px;
     height: 40px;
@@ -14769,15 +14785,15 @@ body.is-section .logo {
     border-radius: 0px;
     margin: 0px;
     padding: 0px;
-    transition: border-color 0.15s ease;
+    transition: border-color 0.15s ease;    
 }
-.fashion-button-1:hover {
+.fashion-button-close-1:hover {
     border-top-color:    #8a55f0;
     border-left-color:   #8a55f0;
     border-right-color:  #ffffff;
     border-bottom-color: #ffffff;
 }
-.fashion-button-2 {
+.fashion-button-close-2 {
     display: flex;
     width: 100%;
     height: 100%;
@@ -14792,16 +14808,16 @@ body.is-section .logo {
     border-radius: 0px;
     margin: 0px;
     padding: 10px;
-    transition: border-color 0.15s ease;
+    transition: border-color 0.15s ease;    
 }
-.fashion-button-2:hover {
+.fashion-button-close-2:hover {
     border-top-color:    #b388ff;
     border-left-color:   #b388ff;
     border-right-color:  #e6ccff;
     border-bottom-color: #e6ccff;
 }
 /* BOTÓN - CERRAR - TEXTO */
-.fashion-button-text {
+.fashion-button-close-text {
     display: block;
     font-family: 'Orbitron', sans-serif;
     font-size: 1.2rem;
@@ -14809,10 +14825,12 @@ body.is-section .logo {
     text-decoration: none;
     text-transform: uppercase;
     line-height: 1;
+    margin: 0px;
+    padding: 0px;    
     cursor: pointer;
-    transition: filter 0.15s ease;
+    transition: filter 0.15s ease;    
 }
-.fashion-button-text:hover {
+.fashion-button-close-text:hover {
     filter: brightness(1.1);
 }
 /* CONTENEDOR */
@@ -14878,7 +14896,7 @@ body.is-section .logo {
     padding: 0px;
     opacity: 0;
     pointer-events: none;
-    transition: opacity 0.3s ease, transform 0.3s ease;
+    transition: opacity 0.3s ease, transform 0.3s ease;    
 }
 .fashion-notification-1.show {
     opacity: 1;
@@ -14909,7 +14927,7 @@ body.is-section .logo {
     border: 4px solid #d0aaff;
     border-radius: 0px;
     margin: 0px;
-    padding: 4px 12px;
+    padding: 10px;
 }
 /* NOTIFICACIÓN - TÍTULO */
 .fashion-notification-title {
@@ -14920,7 +14938,7 @@ body.is-section .logo {
     text-decoration: none;
     text-transform: uppercase;
     text-align: left;
-    line-height: 1.4;
+    line-height: 1;
     margin: 0px;
     padding: 0px;
 }
@@ -14969,11 +14987,10 @@ body.is-section .logo {
     padding: 0px;
 }
 /* NOTIFICACIÓN - BOTÓN PERMANECER */
-.fashion-notification-button-1 {
-    display: flex;
+.fashion-notification-button-stay-1 {
+    display: block;
     width: fit-content;
     box-sizing: border-box;
-    justify-content: center;
     align-items: center;
     background: transparent !important;
     border-top:    2px solid #ffffff;
@@ -14985,18 +15002,16 @@ body.is-section .logo {
     padding: 0px;
     transition: border-color 0.15s ease;
 }
-.fashion-notification-button-1:hover {
+.fashion-notification-button-stay-1:hover {
     border-top-color:    #8a55f0;
     border-left-color:   #8a55f0;
     border-right-color:  #ffffff;
     border-bottom-color: #ffffff;
 }
-.fashion-notification-button-2 {
-    display: flex;
-    width: 100%;
-    height: 100%;
+.fashion-notification-button-stay-2 {
+    display: block;
+    width: fit-content;
     box-sizing: border-box;
-    justify-content: center;
     align-items: center;
     background: #d0aaff !important;
     border-top:    2px solid #e6ccff;
@@ -15008,24 +15023,29 @@ body.is-section .logo {
     padding: 10px 20px;
     transition: border-color 0.15s ease;
 }
-.fashion-notification-button-2:hover {
+.fashion-notification-button-stay-2:hover {
     border-top-color:    #b388ff;
     border-left-color:   #b388ff;
     border-right-color:  #e6ccff;
     border-bottom-color: #e6ccff;
 }
 /* NOTIFICACIÓN - BOTÓN PERMANECER - TEXTO */
-.fashion-notification-button-text {
+.fashion-notification-button-stay-text {
     display: block;
     font-family: 'Orbitron', sans-serif;
     font-size: 1.2rem;
+    font-weight: bold;
     color: #2a0070 !important;
+    text-decoration: none;
     text-transform: uppercase;
+    text-align: center;
     line-height: 1;
+    margin: 0px;
+    padding: 0px;    
     cursor: pointer;
     transition: filter 0.15s ease;
 }
-.fashion-notification-button-text:hover {
+.fashion-notification-button-stay-text:hover {
     filter: brightness(1.1);
 }
 /* ======================================
@@ -15039,13 +15059,12 @@ body.is-section .logo {
 .fashion-notification-bar-mobile { display: none; }
 .fashion-notification-information { display: block; }
 .fashion-notification-information-mobile { display: none; }
-.fashion-notification-button-2 { display: block; }
-.fashion-notification-button-2-mobile { display: none; }
+.fashion-notification-button-stay-2 { display: block; }
+.fashion-notification-button-stay-2-mobile { display: none; }
 /* ======================================
-   FASHION - RESPONSIVE
+   RESPONSIVE: FASHION
 ====================================== */
 @media (max-width: 600px) {
-    /* CONTENEDOR */
     .fashion-container-1-mobile {
         position: relative;
         width: 90%;
@@ -15056,7 +15075,7 @@ body.is-section .logo {
         border-right:  2px solid #8a55f0;
         border-bottom: 2px solid #8a55f0;
         border-radius: 0px;
-        margin: 80px auto 40px auto;
+        margin: 40px auto 40px auto;
         padding: 0px;
     }
     .fashion-container-2-mobile {
@@ -15070,15 +15089,15 @@ body.is-section .logo {
         border-bottom: 2px solid #b388ff;
         border-radius: 0px;
         margin: 0px;
-        padding: 0px;
+        padding: 0px;       
     }
     /* BARRA */
     .fashion-bar-mobile {
         display: flex;
-        justify-content: space-between;
-        align-items: center;
         width: 100%;
         box-sizing: border-box;
+        justify-content: space-between;
+        align-items: center;
         background: #2a0070 !important;
         border: 4px solid #d0aaff;
         border-radius: 0px;
@@ -15094,16 +15113,16 @@ body.is-section .logo {
         text-decoration: none;
         text-transform: uppercase;
         text-align: left;
-        line-height: 1.3;
+        line-height: 1;
         margin: 0px;
-        padding: 0px;
+        padding: 0px;        
     }
     .fashion-title-mobile a {
         color: #ff00a9 !important;
         text-decoration: none;
     }
     /* BOTÓN CERRAR */
-    .fashion-button-1-mobile {
+    .fashion-button-close-1-mobile {
         position: relative;
         display: flex;
         width: 35px;
@@ -15121,13 +15140,13 @@ body.is-section .logo {
         padding: 0px;
         transition: border-color 0.15s ease;
     }
-    .fashion-button-1-mobile:hover {
+    .fashion-button-close-1-mobile:hover {
         border-top-color:    #8a55f0;
         border-left-color:   #8a55f0;
         border-right-color:  #ffffff;
         border-bottom-color: #ffffff;
     }
-    .fashion-button-2-mobile {
+    .fashion-button-close-2-mobile {
         position: relative;
         display: flex;
         width: 100%;
@@ -15135,7 +15154,7 @@ body.is-section .logo {
         box-sizing: border-box;
         justify-content: center;
         align-items: center;
-        background: #d0aaff;
+        background: #d0aaff !important;
         border-top:    2px solid #e6ccff;
         border-left:   2px solid #e6ccff;
         border-right:  2px solid #b388ff;
@@ -15145,24 +15164,28 @@ body.is-section .logo {
         padding: 10px;
         transition: border-color 0.15s ease;
     }
-    .fashion-button-2-mobile:hover {
+    .fashion-button-close-2-mobile:hover {
         border-top-color:    #b388ff;
         border-left-color:   #b388ff;
         border-right-color:  #e6ccff;
         border-bottom-color: #e6ccff;
     }
     /* BOTÓN CERRAR - TEXTO */
-    .fashion-button-text-mobile {
+    .fashion-button-close-text-mobile {
         display: block;
         font-family: 'Orbitron', sans-serif;
         font-size: 1rem;
+        font-weight: bold;
         color: #2a0070 !important;
         text-decoration: none;
         text-transform: uppercase;
+        text-align: center;
         line-height: 1;
+        margin: 0px;
+        padding: 0px;        
         transition: filter 0.15s ease;
     }
-    .fashion-button-text-mobile:hover {
+    .fashion-button-close-text-mobile:hover {
         filter: brightness(1.1);
     }
     /* CONTENEDOR */
@@ -15201,10 +15224,10 @@ body.is-section .logo {
         font-size: 1.05rem;
         color: #00FF00 !important;
         text-decoration: none;
-        line-height: 1.5;
         text-align: left;
+        line-height: 1.5;
         margin: 0 0 10px 0;
-        padding: 0px;
+        padding: 0px;      
     }
     .fashion-text-end-mobile {
         margin-bottom: 0px;
@@ -15259,7 +15282,7 @@ body.is-section .logo {
         border: 4px solid #d0aaff;
         border-radius: 0px;
         margin: 0px;
-        padding: 4px 12px;
+        padding: 10px;
     }
     /* NOTIFICACIÓN - TÍTULO */
     .fashion-notification-title-mobile {
@@ -15270,8 +15293,9 @@ body.is-section .logo {
         text-decoration: none;
         text-transform: uppercase;
         text-align: left;
-        line-height: 1.4;
-        margin: 0;
+        line-height: 1;
+        margin: 0px;
+        padding: 0px;
     }
     .fashion-notification-title-mobile a {
         color: #2a0070 !important;
@@ -15314,15 +15338,14 @@ body.is-section .logo {
         text-transform: uppercase;
         text-align: center;
         line-height: 1.5;
-        margin: 0 0 15px 0;
+        margin: 0 0 10px 0;
         padding: 0px;
     }
     /* NOTIFICACIÓN - BOTÓN PERMANECER */
-    .fashion-notification-button-1-mobile {
-        display: flex;
+    .fashion-notification-button-stay-1-mobile {
+        display: block;
         width: fit-content;
         box-sizing: border-box;
-        justify-content: center;
         align-items: center;
         background: transparent !important;
         border-top:    2px solid #ffffff;
@@ -15330,22 +15353,20 @@ body.is-section .logo {
         border-right:  2px solid #8a55f0;
         border-bottom: 2px solid #8a55f0;
         border-radius: 0px;
-        margin: 0 auto;
-        padding: 0;
+        margin: 0px auto;
+        padding: 0px;
         transition: border-color 0.15s ease;
     }
-    .fashion-notification-button-1-mobile:hover {
+    .fashion-notification-button-stay-1-mobile:hover {
         border-top-color:    #8a55f0;
         border-left-color:   #8a55f0;
         border-right-color:  #ffffff;
         border-bottom-color: #ffffff;
     }
-    .fashion-notification-button-2-mobile {
-        display: flex;
-        width: 100%;
-        height: 100%;
+    .fashion-notification-button-stay-2-mobile {
+        display: block;
+        width: fit-content;
         box-sizing: border-box;
-        justify-content: center;
         align-items: center;
         background: #d0aaff !important;
         border-top:    2px solid #e6ccff;
@@ -15353,28 +15374,33 @@ body.is-section .logo {
         border-right:  2px solid #b388ff;
         border-bottom: 2px solid #b388ff;
         border-radius: 0px;
-        margin: 0;
+        margin: 0px;
         padding: 10px 20px;
         transition: border-color 0.15s ease;
     }
-    .fashion-notification-button-2-mobile:hover {
+    .fashion-notification-button-stay-2-mobile:hover {
         border-top-color:    #b388ff;
         border-left-color:   #b388ff;
         border-right-color:  #e6ccff;
         border-bottom-color: #e6ccff;
     }
     /* NOTIFICACIÓN - BOTÓN PERMANECER -TEXTO */
-    .fashion-notification-button-text-mobile {
+    .fashion-notification-button-stay-text-mobile {
         display: block;
         font-family: 'Orbitron', sans-serif;
         font-size: 1rem;
+        font-weight: bold;     
         color: #2a0070 !important;
+        text-decoration: none;
         text-transform: uppercase;
+        text-align: center;
         line-height: 1;
+        margin: 0px;
+        padding: 0px;        
         cursor: pointer;
         transition: filter 0.15s ease;
     }
-    .fashion-notification-button-text-mobile:hover {
+    .fashion-notification-button-stay-text-mobile:hover {
         filter: brightness(1.1);
     }
 /* ======================================
@@ -15388,8 +15414,8 @@ body.is-section .logo {
 .fashion-notification-bar-mobile { display: block; }
 .fashion-notification-information { display: none; }
 .fashion-notification-information-mobile { display: block; }
-.fashion-notification-button-2 { display: none; }
-.fashion-notification-button-2-mobile { display: block; }
+.fashion-notification-button-stay-2 { display: none; }
+.fashion-notification-button-stay-2-mobile { display: block; }
 }
 @media (max-width: 360px) {
     .fashion-title-mobile { font-size: 1.5rem; }
@@ -15403,7 +15429,6 @@ body.is-section .logo {
 /* ======================================
    JEWELRY - PC
 ====================================== */
-/* CONTENEDOR */
 .jewelry-container-1 {
     position: relative;
     width: 850px;
@@ -15440,7 +15465,7 @@ body.is-section .logo {
     border: 4px solid #d0aaff;
     border-radius: 0px;
     margin: 0px;
-    padding: 15px;
+    padding: 20px;   
 }
 /* TÍTULO */
 .jewelry-title {
@@ -15451,16 +15476,16 @@ body.is-section .logo {
     text-decoration: none;
     text-transform: uppercase;
     text-align: left;
-    line-height: 1.6;
+    line-height: 1;
     margin: 0px;
-    padding: 0px;
+    padding: 0px;    
 }
 .jewelry-title a {
     color: #ff00a9 !important;
     text-decoration: none;
 }
 /* BOTÓN CERRAR */
-.jewelry-button-1 {
+.jewelry-button-close-1 {
     display: flex;
     width: 40px;
     height: 40px;
@@ -15475,15 +15500,15 @@ body.is-section .logo {
     border-radius: 0px;
     margin: 0px;
     padding: 0px;
-    transition: border-color 0.15s ease;
+    transition: border-color 0.15s ease;    
 }
-.jewelry-button-1:hover {
+.jewelry-button-close-1:hover {
     border-top-color:    #8a55f0;
     border-left-color:   #8a55f0;
     border-right-color:  #ffffff;
     border-bottom-color: #ffffff;
 }
-.jewelry-button-2 {
+.jewelry-button-close-2 {
     display: flex;
     width: 100%;
     height: 100%;
@@ -15498,16 +15523,16 @@ body.is-section .logo {
     border-radius: 0px;
     margin: 0px;
     padding: 10px;
-    transition: border-color 0.15s ease;
+    transition: border-color 0.15s ease;    
 }
-.jewelry-button-2:hover {
+.jewelry-button-close-2:hover {
     border-top-color:    #b388ff;
     border-left-color:   #b388ff;
     border-right-color:  #e6ccff;
     border-bottom-color: #e6ccff;
 }
 /* BOTÓN - CERRAR - TEXTO */
-.jewelry-button-text {
+.jewelry-button-close-text {
     display: block;
     font-family: 'Orbitron', sans-serif;
     font-size: 1.2rem;
@@ -15515,10 +15540,12 @@ body.is-section .logo {
     text-decoration: none;
     text-transform: uppercase;
     line-height: 1;
+    margin: 0px;
+    padding: 0px;    
     cursor: pointer;
-    transition: filter 0.15s ease;
+    transition: filter 0.15s ease;    
 }
-.jewelry-button-text:hover {
+.jewelry-button-close-text:hover {
     filter: brightness(1.1);
 }
 /* CONTENEDOR */
@@ -15584,7 +15611,7 @@ body.is-section .logo {
     padding: 0px;
     opacity: 0;
     pointer-events: none;
-    transition: opacity 0.3s ease, transform 0.3s ease;
+    transition: opacity 0.3s ease, transform 0.3s ease;    
 }
 .jewelry-notification-1.show {
     opacity: 1;
@@ -15615,7 +15642,7 @@ body.is-section .logo {
     border: 4px solid #d0aaff;
     border-radius: 0px;
     margin: 0px;
-    padding: 4px 12px;
+    padding: 10px;
 }
 /* NOTIFICACIÓN - TÍTULO */
 .jewelry-notification-title {
@@ -15626,7 +15653,7 @@ body.is-section .logo {
     text-decoration: none;
     text-transform: uppercase;
     text-align: left;
-    line-height: 1.4;
+    line-height: 1;
     margin: 0px;
     padding: 0px;
 }
@@ -15675,11 +15702,10 @@ body.is-section .logo {
     padding: 0px;
 }
 /* NOTIFICACIÓN - BOTÓN PERMANECER */
-.jewelry-notification-button-1 {
-    display: flex;
+.jewelry-notification-button-stay-1 {
+    display: block;
     width: fit-content;
     box-sizing: border-box;
-    justify-content: center;
     align-items: center;
     background: transparent !important;
     border-top:    2px solid #ffffff;
@@ -15691,18 +15717,16 @@ body.is-section .logo {
     padding: 0px;
     transition: border-color 0.15s ease;
 }
-.jewelry-notification-button-1:hover {
+.jewelry-notification-button-stay-1:hover {
     border-top-color:    #8a55f0;
     border-left-color:   #8a55f0;
     border-right-color:  #ffffff;
     border-bottom-color: #ffffff;
 }
-.jewelry-notification-button-2 {
-    display: flex;
-    width: 100%;
-    height: 100%;
+.jewelry-notification-button-stay-2 {
+    display: block;
+    width: fit-content;
     box-sizing: border-box;
-    justify-content: center;
     align-items: center;
     background: #d0aaff !important;
     border-top:    2px solid #e6ccff;
@@ -15714,24 +15738,29 @@ body.is-section .logo {
     padding: 10px 20px;
     transition: border-color 0.15s ease;
 }
-.jewelry-notification-button-2:hover {
+.jewelry-notification-button-stay-2:hover {
     border-top-color:    #b388ff;
     border-left-color:   #b388ff;
     border-right-color:  #e6ccff;
     border-bottom-color: #e6ccff;
 }
 /* NOTIFICACIÓN - BOTÓN PERMANECER - TEXTO */
-.jewelry-notification-button-text {
+.jewelry-notification-button-stay-text {
     display: block;
     font-family: 'Orbitron', sans-serif;
     font-size: 1.2rem;
+    font-weight: bold;
     color: #2a0070 !important;
+    text-decoration: none;
     text-transform: uppercase;
+    text-align: center;
     line-height: 1;
+    margin: 0px;
+    padding: 0px;    
     cursor: pointer;
     transition: filter 0.15s ease;
 }
-.jewelry-notification-button-text:hover {
+.jewelry-notification-button-stay-text:hover {
     filter: brightness(1.1);
 }
 /* ======================================
@@ -15745,13 +15774,12 @@ body.is-section .logo {
 .jewelry-notification-bar-mobile { display: none; }
 .jewelry-notification-information { display: block; }
 .jewelry-notification-information-mobile { display: none; }
-.jewelry-notification-button-2 { display: block; }
-.jewelry-notification-button-2-mobile { display: none; }
+.jewelry-notification-button-stay-2 { display: block; }
+.jewelry-notification-button-stay-2-mobile { display: none; }
 /* ======================================
-   JEWELRY - RESPONSIVE
+   RESPONSIVE: JEWELRY
 ====================================== */
 @media (max-width: 600px) {
-    /* CONTENEDOR */
     .jewelry-container-1-mobile {
         position: relative;
         width: 90%;
@@ -15762,7 +15790,7 @@ body.is-section .logo {
         border-right:  2px solid #8a55f0;
         border-bottom: 2px solid #8a55f0;
         border-radius: 0px;
-        margin: 80px auto 40px auto;
+        margin: 40px auto 40px auto;
         padding: 0px;
     }
     .jewelry-container-2-mobile {
@@ -15776,15 +15804,15 @@ body.is-section .logo {
         border-bottom: 2px solid #b388ff;
         border-radius: 0px;
         margin: 0px;
-        padding: 0px;
+        padding: 0px;       
     }
     /* BARRA */
     .jewelry-bar-mobile {
         display: flex;
-        justify-content: space-between;
-        align-items: center;
         width: 100%;
         box-sizing: border-box;
+        justify-content: space-between;
+        align-items: center;
         background: #2a0070 !important;
         border: 4px solid #d0aaff;
         border-radius: 0px;
@@ -15800,16 +15828,16 @@ body.is-section .logo {
         text-decoration: none;
         text-transform: uppercase;
         text-align: left;
-        line-height: 1.3;
+        line-height: 1;
         margin: 0px;
-        padding: 0px;
+        padding: 0px;        
     }
     .jewelry-title-mobile a {
         color: #ff00a9 !important;
         text-decoration: none;
     }
     /* BOTÓN CERRAR */
-    .jewelry-button-1-mobile {
+    .jewelry-button-close-1-mobile {
         position: relative;
         display: flex;
         width: 35px;
@@ -15827,13 +15855,13 @@ body.is-section .logo {
         padding: 0px;
         transition: border-color 0.15s ease;
     }
-    .jewelry-button-1-mobile:hover {
+    .jewelry-button-close-1-mobile:hover {
         border-top-color:    #8a55f0;
         border-left-color:   #8a55f0;
         border-right-color:  #ffffff;
         border-bottom-color: #ffffff;
     }
-    .jewelry-button-2-mobile {
+    .jewelry-button-close-2-mobile {
         position: relative;
         display: flex;
         width: 100%;
@@ -15841,7 +15869,7 @@ body.is-section .logo {
         box-sizing: border-box;
         justify-content: center;
         align-items: center;
-        background: #d0aaff;
+        background: #d0aaff !important;
         border-top:    2px solid #e6ccff;
         border-left:   2px solid #e6ccff;
         border-right:  2px solid #b388ff;
@@ -15851,24 +15879,28 @@ body.is-section .logo {
         padding: 10px;
         transition: border-color 0.15s ease;
     }
-    .jewelry-button-2-mobile:hover {
+    .jewelry-button-close-2-mobile:hover {
         border-top-color:    #b388ff;
         border-left-color:   #b388ff;
         border-right-color:  #e6ccff;
         border-bottom-color: #e6ccff;
     }
     /* BOTÓN CERRAR - TEXTO */
-    .jewelry-button-text-mobile {
+    .jewelry-button-close-text-mobile {
         display: block;
         font-family: 'Orbitron', sans-serif;
         font-size: 1rem;
+        font-weight: bold;
         color: #2a0070 !important;
         text-decoration: none;
         text-transform: uppercase;
+        text-align: center;
         line-height: 1;
+        margin: 0px;
+        padding: 0px;        
         transition: filter 0.15s ease;
     }
-    .jewelry-button-text-mobile:hover {
+    .jewelry-button-close-text-mobile:hover {
         filter: brightness(1.1);
     }
     /* CONTENEDOR */
@@ -15907,10 +15939,10 @@ body.is-section .logo {
         font-size: 1.05rem;
         color: #00FF00 !important;
         text-decoration: none;
-        line-height: 1.5;
         text-align: left;
+        line-height: 1.5;
         margin: 0 0 10px 0;
-        padding: 0px;
+        padding: 0px;      
     }
     .jewelry-text-end-mobile {
         margin-bottom: 0px;
@@ -15965,7 +15997,7 @@ body.is-section .logo {
         border: 4px solid #d0aaff;
         border-radius: 0px;
         margin: 0px;
-        padding: 4px 12px;
+        padding: 10px;
     }
     /* NOTIFICACIÓN - TÍTULO */
     .jewelry-notification-title-mobile {
@@ -15976,8 +16008,9 @@ body.is-section .logo {
         text-decoration: none;
         text-transform: uppercase;
         text-align: left;
-        line-height: 1.4;
-        margin: 0;
+        line-height: 1;
+        margin: 0px;
+        padding: 0px;
     }
     .jewelry-notification-title-mobile a {
         color: #2a0070 !important;
@@ -16020,15 +16053,14 @@ body.is-section .logo {
         text-transform: uppercase;
         text-align: center;
         line-height: 1.5;
-        margin: 0 0 15px 0;
+        margin: 0 0 10px 0;
         padding: 0px;
     }
     /* NOTIFICACIÓN - BOTÓN PERMANECER */
-    .jewelry-notification-button-1-mobile {
-        display: flex;
+    .jewelry-notification-button-stay-1-mobile {
+        display: block;
         width: fit-content;
         box-sizing: border-box;
-        justify-content: center;
         align-items: center;
         background: transparent !important;
         border-top:    2px solid #ffffff;
@@ -16036,22 +16068,20 @@ body.is-section .logo {
         border-right:  2px solid #8a55f0;
         border-bottom: 2px solid #8a55f0;
         border-radius: 0px;
-        margin: 0 auto;
-        padding: 0;
+        margin: 0px auto;
+        padding: 0px;
         transition: border-color 0.15s ease;
     }
-    .jewelry-notification-button-1-mobile:hover {
+    .jewelry-notification-button-stay-1-mobile:hover {
         border-top-color:    #8a55f0;
         border-left-color:   #8a55f0;
         border-right-color:  #ffffff;
         border-bottom-color: #ffffff;
     }
-    .jewelry-notification-button-2-mobile {
-        display: flex;
-        width: 100%;
-        height: 100%;
+    .jewelry-notification-button-stay-2-mobile {
+        display: block;
+        width: fit-content;
         box-sizing: border-box;
-        justify-content: center;
         align-items: center;
         background: #d0aaff !important;
         border-top:    2px solid #e6ccff;
@@ -16059,28 +16089,33 @@ body.is-section .logo {
         border-right:  2px solid #b388ff;
         border-bottom: 2px solid #b388ff;
         border-radius: 0px;
-        margin: 0;
+        margin: 0px;
         padding: 10px 20px;
         transition: border-color 0.15s ease;
     }
-    .jewelry-notification-button-2-mobile:hover {
+    .jewelry-notification-button-stay-2-mobile:hover {
         border-top-color:    #b388ff;
         border-left-color:   #b388ff;
         border-right-color:  #e6ccff;
         border-bottom-color: #e6ccff;
     }
     /* NOTIFICACIÓN - BOTÓN PERMANECER -TEXTO */
-    .jewelry-notification-button-text-mobile {
+    .jewelry-notification-button-stay-text-mobile {
         display: block;
         font-family: 'Orbitron', sans-serif;
         font-size: 1rem;
+        font-weight: bold;     
         color: #2a0070 !important;
+        text-decoration: none;
         text-transform: uppercase;
+        text-align: center;
         line-height: 1;
+        margin: 0px;
+        padding: 0px;        
         cursor: pointer;
         transition: filter 0.15s ease;
     }
-    .jewelry-notification-button-text-mobile:hover {
+    .jewelry-notification-button-stay-text-mobile:hover {
         filter: brightness(1.1);
     }
 /* ======================================
@@ -16094,8 +16129,8 @@ body.is-section .logo {
 .jewelry-notification-bar-mobile { display: block; }
 .jewelry-notification-information { display: none; }
 .jewelry-notification-information-mobile { display: block; }
-.jewelry-notification-button-2 { display: none; }
-.jewelry-notification-button-2-mobile { display: block; }
+.jewelry-notification-button-stay-2 { display: none; }
+.jewelry-notification-button-stay-2-mobile { display: block; }
 }
 @media (max-width: 360px) {
     .jewelry-title-mobile { font-size: 1.5rem; }
@@ -16109,7 +16144,6 @@ body.is-section .logo {
 /* ======================================
    TECHNOLOGY - PC
 ====================================== */
-/* CONTENEDOR */
 .technology-container-1 {
     position: relative;
     width: 850px;
@@ -16146,7 +16180,7 @@ body.is-section .logo {
     border: 4px solid #d0aaff;
     border-radius: 0px;
     margin: 0px;
-    padding: 15px;
+    padding: 20px;   
 }
 /* TÍTULO */
 .technology-title {
@@ -16157,16 +16191,16 @@ body.is-section .logo {
     text-decoration: none;
     text-transform: uppercase;
     text-align: left;
-    line-height: 1.6;
+    line-height: 1;
     margin: 0px;
-    padding: 0px;
+    padding: 0px;    
 }
 .technology-title a {
     color: #ff00a9 !important;
     text-decoration: none;
 }
 /* BOTÓN CERRAR */
-.technology-button-1 {
+.technology-button-close-1 {
     display: flex;
     width: 40px;
     height: 40px;
@@ -16181,15 +16215,15 @@ body.is-section .logo {
     border-radius: 0px;
     margin: 0px;
     padding: 0px;
-    transition: border-color 0.15s ease;
+    transition: border-color 0.15s ease;    
 }
-.technology-button-1:hover {
+.technology-button-close-1:hover {
     border-top-color:    #8a55f0;
     border-left-color:   #8a55f0;
     border-right-color:  #ffffff;
     border-bottom-color: #ffffff;
 }
-.technology-button-2 {
+.technology-button-close-2 {
     display: flex;
     width: 100%;
     height: 100%;
@@ -16204,16 +16238,16 @@ body.is-section .logo {
     border-radius: 0px;
     margin: 0px;
     padding: 10px;
-    transition: border-color 0.15s ease;
+    transition: border-color 0.15s ease;    
 }
-.technology-button-2:hover {
+.technology-button-close-2:hover {
     border-top-color:    #b388ff;
     border-left-color:   #b388ff;
     border-right-color:  #e6ccff;
     border-bottom-color: #e6ccff;
 }
 /* BOTÓN - CERRAR - TEXTO */
-.technology-button-text {
+.technology-button-close-text {
     display: block;
     font-family: 'Orbitron', sans-serif;
     font-size: 1.2rem;
@@ -16221,10 +16255,12 @@ body.is-section .logo {
     text-decoration: none;
     text-transform: uppercase;
     line-height: 1;
+    margin: 0px;
+    padding: 0px;    
     cursor: pointer;
-    transition: filter 0.15s ease;
+    transition: filter 0.15s ease;    
 }
-.technology-button-text:hover {
+.technology-button-close-text:hover {
     filter: brightness(1.1);
 }
 /* CONTENEDOR */
@@ -16290,7 +16326,7 @@ body.is-section .logo {
     padding: 0px;
     opacity: 0;
     pointer-events: none;
-    transition: opacity 0.3s ease, transform 0.3s ease;
+    transition: opacity 0.3s ease, transform 0.3s ease;    
 }
 .technology-notification-1.show {
     opacity: 1;
@@ -16321,7 +16357,7 @@ body.is-section .logo {
     border: 4px solid #d0aaff;
     border-radius: 0px;
     margin: 0px;
-    padding: 4px 12px;
+    padding: 10px;
 }
 /* NOTIFICACIÓN - TÍTULO */
 .technology-notification-title {
@@ -16332,7 +16368,7 @@ body.is-section .logo {
     text-decoration: none;
     text-transform: uppercase;
     text-align: left;
-    line-height: 1.4;
+    line-height: 1;
     margin: 0px;
     padding: 0px;
 }
@@ -16381,11 +16417,10 @@ body.is-section .logo {
     padding: 0px;
 }
 /* NOTIFICACIÓN - BOTÓN PERMANECER */
-.technology-notification-button-1 {
-    display: flex;
+.technology-notification-button-stay-1 {
+    display: block;
     width: fit-content;
     box-sizing: border-box;
-    justify-content: center;
     align-items: center;
     background: transparent !important;
     border-top:    2px solid #ffffff;
@@ -16397,18 +16432,16 @@ body.is-section .logo {
     padding: 0px;
     transition: border-color 0.15s ease;
 }
-.technology-notification-button-1:hover {
+.technology-notification-button-stay-1:hover {
     border-top-color:    #8a55f0;
     border-left-color:   #8a55f0;
     border-right-color:  #ffffff;
     border-bottom-color: #ffffff;
 }
-.technology-notification-button-2 {
-    display: flex;
-    width: 100%;
-    height: 100%;
+.technology-notification-button-stay-2 {
+    display: block;
+    width: fit-content;
     box-sizing: border-box;
-    justify-content: center;
     align-items: center;
     background: #d0aaff !important;
     border-top:    2px solid #e6ccff;
@@ -16420,24 +16453,29 @@ body.is-section .logo {
     padding: 10px 20px;
     transition: border-color 0.15s ease;
 }
-.technology-notification-button-2:hover {
+.technology-notification-button-stay-2:hover {
     border-top-color:    #b388ff;
     border-left-color:   #b388ff;
     border-right-color:  #e6ccff;
     border-bottom-color: #e6ccff;
 }
 /* NOTIFICACIÓN - BOTÓN PERMANECER - TEXTO */
-.technology-notification-button-text {
+.technology-notification-button-stay-text {
     display: block;
     font-family: 'Orbitron', sans-serif;
     font-size: 1.2rem;
+    font-weight: bold;
     color: #2a0070 !important;
+    text-decoration: none;
     text-transform: uppercase;
+    text-align: center;
     line-height: 1;
+    margin: 0px;
+    padding: 0px;    
     cursor: pointer;
     transition: filter 0.15s ease;
 }
-.technology-notification-button-text:hover {
+.technology-notification-button-stay-text:hover {
     filter: brightness(1.1);
 }
 /* ======================================
@@ -16451,13 +16489,12 @@ body.is-section .logo {
 .technology-notification-bar-mobile { display: none; }
 .technology-notification-information { display: block; }
 .technology-notification-information-mobile { display: none; }
-.technology-notification-button-2 { display: block; }
-.technology-notification-button-2-mobile { display: none; }
+.technology-notification-button-stay-2 { display: block; }
+.technology-notification-button-stay-2-mobile { display: none; }
 /* ======================================
-   TECHNOLOGY - RESPONSIVE
+   RESPONSIVE: TECHNOLOGY
 ====================================== */
 @media (max-width: 600px) {
-    /* CONTENEDOR */
     .technology-container-1-mobile {
         position: relative;
         width: 90%;
@@ -16468,7 +16505,7 @@ body.is-section .logo {
         border-right:  2px solid #8a55f0;
         border-bottom: 2px solid #8a55f0;
         border-radius: 0px;
-        margin: 80px auto 40px auto;
+        margin: 40px auto 40px auto;
         padding: 0px;
     }
     .technology-container-2-mobile {
@@ -16482,15 +16519,15 @@ body.is-section .logo {
         border-bottom: 2px solid #b388ff;
         border-radius: 0px;
         margin: 0px;
-        padding: 0px;
+        padding: 0px;       
     }
     /* BARRA */
     .technology-bar-mobile {
         display: flex;
-        justify-content: space-between;
-        align-items: center;
         width: 100%;
         box-sizing: border-box;
+        justify-content: space-between;
+        align-items: center;
         background: #2a0070 !important;
         border: 4px solid #d0aaff;
         border-radius: 0px;
@@ -16506,16 +16543,16 @@ body.is-section .logo {
         text-decoration: none;
         text-transform: uppercase;
         text-align: left;
-        line-height: 1.3;
+        line-height: 1;
         margin: 0px;
-        padding: 0px;
+        padding: 0px;        
     }
     .technology-title-mobile a {
         color: #ff00a9 !important;
         text-decoration: none;
     }
     /* BOTÓN CERRAR */
-    .technology-button-1-mobile {
+    .technology-button-close-1-mobile {
         position: relative;
         display: flex;
         width: 35px;
@@ -16533,13 +16570,13 @@ body.is-section .logo {
         padding: 0px;
         transition: border-color 0.15s ease;
     }
-    .technology-button-1-mobile:hover {
+    .technology-button-close-1-mobile:hover {
         border-top-color:    #8a55f0;
         border-left-color:   #8a55f0;
         border-right-color:  #ffffff;
         border-bottom-color: #ffffff;
     }
-    .technology-button-2-mobile {
+    .technology-button-close-2-mobile {
         position: relative;
         display: flex;
         width: 100%;
@@ -16547,7 +16584,7 @@ body.is-section .logo {
         box-sizing: border-box;
         justify-content: center;
         align-items: center;
-        background: #d0aaff;
+        background: #d0aaff !important;
         border-top:    2px solid #e6ccff;
         border-left:   2px solid #e6ccff;
         border-right:  2px solid #b388ff;
@@ -16557,24 +16594,28 @@ body.is-section .logo {
         padding: 10px;
         transition: border-color 0.15s ease;
     }
-    .technology-button-2-mobile:hover {
+    .technology-button-close-2-mobile:hover {
         border-top-color:    #b388ff;
         border-left-color:   #b388ff;
         border-right-color:  #e6ccff;
         border-bottom-color: #e6ccff;
     }
     /* BOTÓN CERRAR - TEXTO */
-    .technology-button-text-mobile {
+    .technology-button-close-text-mobile {
         display: block;
         font-family: 'Orbitron', sans-serif;
         font-size: 1rem;
+        font-weight: bold;
         color: #2a0070 !important;
         text-decoration: none;
         text-transform: uppercase;
+        text-align: center;
         line-height: 1;
+        margin: 0px;
+        padding: 0px;        
         transition: filter 0.15s ease;
     }
-    .technology-button-text-mobile:hover {
+    .technology-button-close-text-mobile:hover {
         filter: brightness(1.1);
     }
     /* CONTENEDOR */
@@ -16613,10 +16654,10 @@ body.is-section .logo {
         font-size: 1.05rem;
         color: #00FF00 !important;
         text-decoration: none;
-        line-height: 1.5;
         text-align: left;
+        line-height: 1.5;
         margin: 0 0 10px 0;
-        padding: 0px;
+        padding: 0px;      
     }
     .technology-text-end-mobile {
         margin-bottom: 0px;
@@ -16671,7 +16712,7 @@ body.is-section .logo {
         border: 4px solid #d0aaff;
         border-radius: 0px;
         margin: 0px;
-        padding: 4px 12px;
+        padding: 10px;
     }
     /* NOTIFICACIÓN - TÍTULO */
     .technology-notification-title-mobile {
@@ -16682,8 +16723,9 @@ body.is-section .logo {
         text-decoration: none;
         text-transform: uppercase;
         text-align: left;
-        line-height: 1.4;
-        margin: 0;
+        line-height: 1;
+        margin: 0px;
+        padding: 0px;
     }
     .technology-notification-title-mobile a {
         color: #2a0070 !important;
@@ -16726,15 +16768,14 @@ body.is-section .logo {
         text-transform: uppercase;
         text-align: center;
         line-height: 1.5;
-        margin: 0 0 15px 0;
+        margin: 0 0 10px 0;
         padding: 0px;
     }
     /* NOTIFICACIÓN - BOTÓN PERMANECER */
-    .technology-notification-button-1-mobile {
-        display: flex;
+    .technology-notification-button-stay-1-mobile {
+        display: block;
         width: fit-content;
         box-sizing: border-box;
-        justify-content: center;
         align-items: center;
         background: transparent !important;
         border-top:    2px solid #ffffff;
@@ -16742,22 +16783,20 @@ body.is-section .logo {
         border-right:  2px solid #8a55f0;
         border-bottom: 2px solid #8a55f0;
         border-radius: 0px;
-        margin: 0 auto;
-        padding: 0;
+        margin: 0px auto;
+        padding: 0px;
         transition: border-color 0.15s ease;
     }
-    .technology-notification-button-1-mobile:hover {
+    .technology-notification-button-stay-1-mobile:hover {
         border-top-color:    #8a55f0;
         border-left-color:   #8a55f0;
         border-right-color:  #ffffff;
         border-bottom-color: #ffffff;
     }
-    .technology-notification-button-2-mobile {
-        display: flex;
-        width: 100%;
-        height: 100%;
+    .technology-notification-button-stay-2-mobile {
+        display: block;
+        width: fit-content;
         box-sizing: border-box;
-        justify-content: center;
         align-items: center;
         background: #d0aaff !important;
         border-top:    2px solid #e6ccff;
@@ -16765,28 +16804,33 @@ body.is-section .logo {
         border-right:  2px solid #b388ff;
         border-bottom: 2px solid #b388ff;
         border-radius: 0px;
-        margin: 0;
+        margin: 0px;
         padding: 10px 20px;
         transition: border-color 0.15s ease;
     }
-    .technology-notification-button-2-mobile:hover {
+    .technology-notification-button-stay-2-mobile:hover {
         border-top-color:    #b388ff;
         border-left-color:   #b388ff;
         border-right-color:  #e6ccff;
         border-bottom-color: #e6ccff;
     }
     /* NOTIFICACIÓN - BOTÓN PERMANECER -TEXTO */
-    .technology-notification-button-text-mobile {
+    .technology-notification-button-stay-text-mobile {
         display: block;
         font-family: 'Orbitron', sans-serif;
         font-size: 1rem;
+        font-weight: bold;     
         color: #2a0070 !important;
+        text-decoration: none;
         text-transform: uppercase;
+        text-align: center;
         line-height: 1;
+        margin: 0px;
+        padding: 0px;        
         cursor: pointer;
         transition: filter 0.15s ease;
     }
-    .technology-notification-button-text-mobile:hover {
+    .technology-notification-button-stay-text-mobile:hover {
         filter: brightness(1.1);
     }
 /* ======================================
@@ -16800,8 +16844,8 @@ body.is-section .logo {
 .technology-notification-bar-mobile { display: block; }
 .technology-notification-information { display: none; }
 .technology-notification-information-mobile { display: block; }
-.technology-notification-button-2 { display: none; }
-.technology-notification-button-2-mobile { display: block; }
+.technology-notification-button-stay-2 { display: none; }
+.technology-notification-button-stay-2-mobile { display: block; }
 }
 @media (max-width: 360px) {
     .technology-title-mobile { font-size: 1.5rem; }
@@ -16810,6 +16854,16 @@ body.is-section .logo {
     .technology-title-mobile { font-size: 1.3rem; }
     .technology-text-mobile { font-size: 0.8rem; }
 }
+
+
+
+
+
+
+
+
+
+
 
 
 /* ======================================
@@ -17848,6 +17902,15 @@ body.is-section .logo {
     .workinprogress-title-mobile { font-size: 1.3rem; }
     .workinprogress-text-mobile { font-size: 0.8rem; }
 }
+
+
+
+
+
+
+
+
+
 
 
 /* ======================================
