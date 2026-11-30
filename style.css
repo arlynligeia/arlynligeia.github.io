@@ -20976,10 +20976,14 @@ body.is-section .logo {
 }
 
 
+
+
+
+
+
 /* ======================================
    TERMS AND CONDITIONS - PC
 ====================================== */
-/* CONTENEDOR */
 .termsandconditions-container-1 {
     position: relative;
     width: 850px;
@@ -21016,7 +21020,7 @@ body.is-section .logo {
     border: 4px solid #d0aaff;
     border-radius: 0px;
     margin: 0px;
-    padding: 15px;
+    padding: 20px;   
 }
 /* TÍTULO */
 .termsandconditions-title {
@@ -21027,16 +21031,16 @@ body.is-section .logo {
     text-decoration: none;
     text-transform: uppercase;
     text-align: left;
-    line-height: 1.6;
+    line-height: 1;
     margin: 0px;
-    padding: 0px;
+    padding: 0px;    
 }
 .termsandconditions-title a {
     color: #ff00a9 !important;
     text-decoration: none;
 }
 /* BOTÓN CERRAR */
-.termsandconditions-button-1 {
+.termsandconditions-button-close-1 {
     display: flex;
     width: 40px;
     height: 40px;
@@ -21051,15 +21055,15 @@ body.is-section .logo {
     border-radius: 0px;
     margin: 0px;
     padding: 0px;
-    transition: border-color 0.15s ease;
+    transition: border-color 0.15s ease;    
 }
-.termsandconditions-button-1:hover {
+.termsandconditions-button-close-1:hover {
     border-top-color:    #8a55f0;
     border-left-color:   #8a55f0;
     border-right-color:  #ffffff;
     border-bottom-color: #ffffff;
 }
-.termsandconditions-button-2 {
+.termsandconditions-button-close-2 {
     display: flex;
     width: 100%;
     height: 100%;
@@ -21074,16 +21078,16 @@ body.is-section .logo {
     border-radius: 0px;
     margin: 0px;
     padding: 10px;
-    transition: border-color 0.15s ease;
+    transition: border-color 0.15s ease;    
 }
-.termsandconditions-button-2:hover {
+.termsandconditions-button-close-2:hover {
     border-top-color:    #b388ff;
     border-left-color:   #b388ff;
     border-right-color:  #e6ccff;
     border-bottom-color: #e6ccff;
 }
 /* BOTÓN - CERRAR - TEXTO */
-.termsandconditions-button-text {
+.termsandconditions-button-close-text {
     display: block;
     font-family: 'Orbitron', sans-serif;
     font-size: 1.2rem;
@@ -21091,10 +21095,12 @@ body.is-section .logo {
     text-decoration: none;
     text-transform: uppercase;
     line-height: 1;
+    margin: 0px;
+    padding: 0px;    
     cursor: pointer;
-    transition: filter 0.15s ease;
+    transition: filter 0.15s ease;    
 }
-.termsandconditions-button-text:hover {
+.termsandconditions-button-close-text:hover {
     filter: brightness(1.1);
 }
 /* CONTENEDOR */
@@ -21160,7 +21166,7 @@ body.is-section .logo {
     padding: 0px;
     opacity: 0;
     pointer-events: none;
-    transition: opacity 0.3s ease, transform 0.3s ease;
+    transition: opacity 0.3s ease, transform 0.3s ease;    
 }
 .termsandconditions-notification-1.show {
     opacity: 1;
@@ -21191,7 +21197,7 @@ body.is-section .logo {
     border: 4px solid #d0aaff;
     border-radius: 0px;
     margin: 0px;
-    padding: 4px 12px;
+    padding: 10px;
 }
 /* NOTIFICACIÓN - TÍTULO */
 .termsandconditions-notification-title {
@@ -21202,7 +21208,7 @@ body.is-section .logo {
     text-decoration: none;
     text-transform: uppercase;
     text-align: left;
-    line-height: 1.4;
+    line-height: 1;
     margin: 0px;
     padding: 0px;
 }
@@ -21238,7 +21244,7 @@ body.is-section .logo {
     box-sizing: border-box;
     margin: 0px;
     padding: 0px;
-    }
+}
 /* NOTIFICACIÓN - TEXTO */
 .termsandconditions-notification-text {
     font-family: 'Share Tech Mono', monospace;
@@ -21251,11 +21257,10 @@ body.is-section .logo {
     padding: 0px;
 }
 /* NOTIFICACIÓN - BOTÓN PERMANECER */
-.termsandconditions-notification-button-1 {
-    display: flex;
+.termsandconditions-notification-button-stay-1 {
+    display: block;
     width: fit-content;
     box-sizing: border-box;
-    justify-content: center;
     align-items: center;
     background: transparent !important;
     border-top:    2px solid #ffffff;
@@ -21267,18 +21272,16 @@ body.is-section .logo {
     padding: 0px;
     transition: border-color 0.15s ease;
 }
-.termsandconditions-notification-button-1:hover {
+.termsandconditions-notification-button-stay-1:hover {
     border-top-color:    #8a55f0;
     border-left-color:   #8a55f0;
     border-right-color:  #ffffff;
     border-bottom-color: #ffffff;
 }
-.termsandconditions-notification-button-2 {
-    display: flex;
-    width: 100%;
-    height: 100%;
+.termsandconditions-notification-button-stay-2 {
+    display: block;
+    width: fit-content;
     box-sizing: border-box;
-    justify-content: center;
     align-items: center;
     background: #d0aaff !important;
     border-top:    2px solid #e6ccff;
@@ -21290,24 +21293,29 @@ body.is-section .logo {
     padding: 10px 20px;
     transition: border-color 0.15s ease;
 }
-.termsandconditions-notification-button-2:hover {
+.termsandconditions-notification-button-stay-2:hover {
     border-top-color:    #b388ff;
     border-left-color:   #b388ff;
     border-right-color:  #e6ccff;
     border-bottom-color: #e6ccff;
 }
 /* NOTIFICACIÓN - BOTÓN PERMANECER - TEXTO */
-.termsandconditions-notification-button-text {
+.termsandconditions-notification-button-stay-text {
     display: block;
     font-family: 'Orbitron', sans-serif;
     font-size: 1.2rem;
+    font-weight: bold;
     color: #2a0070 !important;
+    text-decoration: none;
     text-transform: uppercase;
+    text-align: center;
     line-height: 1;
+    margin: 0px;
+    padding: 0px;    
     cursor: pointer;
     transition: filter 0.15s ease;
 }
-.termsandconditions-notification-button-text:hover {
+.termsandconditions-notification-button-stay-text:hover {
     filter: brightness(1.1);
 }
 /* ======================================
@@ -21321,13 +21329,12 @@ body.is-section .logo {
 .termsandconditions-notification-bar-mobile { display: none; }
 .termsandconditions-notification-information { display: block; }
 .termsandconditions-notification-information-mobile { display: none; }
-.termsandconditions-notification-button-2 { display: block; }
-.termsandconditions-notification-button-2-mobile { display: none; }
+.termsandconditions-notification-button-stay-2 { display: block; }
+.termsandconditions-notification-button-stay-2-mobile { display: none; }
 /* ======================================
-   TERMS AND CONDITIONS - RESPONSIVE
+   RESPONSIVE: TERMS AND CONDITIONS
 ====================================== */
 @media (max-width: 600px) {
-    /* CONTENEDOR */
     .termsandconditions-container-1-mobile {
         position: relative;
         width: 90%;
@@ -21338,7 +21345,7 @@ body.is-section .logo {
         border-right:  2px solid #8a55f0;
         border-bottom: 2px solid #8a55f0;
         border-radius: 0px;
-        margin: 80px auto 40px auto;
+        margin: 40px auto 40px auto;
         padding: 0px;
     }
     .termsandconditions-container-2-mobile {
@@ -21352,15 +21359,15 @@ body.is-section .logo {
         border-bottom: 2px solid #b388ff;
         border-radius: 0px;
         margin: 0px;
-        padding: 0px;
+        padding: 0px;       
     }
     /* BARRA */
     .termsandconditions-bar-mobile {
         display: flex;
-        justify-content: space-between;
-        align-items: center;
         width: 100%;
         box-sizing: border-box;
+        justify-content: space-between;
+        align-items: center;
         background: #2a0070 !important;
         border: 4px solid #d0aaff;
         border-radius: 0px;
@@ -21376,16 +21383,16 @@ body.is-section .logo {
         text-decoration: none;
         text-transform: uppercase;
         text-align: left;
-        line-height: 1.3;
+        line-height: 1;
         margin: 0px;
-        padding: 0px;
+        padding: 0px;        
     }
     .termsandconditions-title-mobile a {
         color: #ff00a9 !important;
         text-decoration: none;
     }
     /* BOTÓN CERRAR */
-    .termsandconditions-button-1-mobile {
+    .termsandconditions-button-close-1-mobile {
         position: relative;
         display: flex;
         width: 35px;
@@ -21403,13 +21410,13 @@ body.is-section .logo {
         padding: 0px;
         transition: border-color 0.15s ease;
     }
-    .termsandconditions-button-1-mobile:hover {
+    .termsandconditions-button-close-1-mobile:hover {
         border-top-color:    #8a55f0;
         border-left-color:   #8a55f0;
         border-right-color:  #ffffff;
         border-bottom-color: #ffffff;
     }
-    .termsandconditions-button-2-mobile {
+    .termsandconditions-button-close-2-mobile {
         position: relative;
         display: flex;
         width: 100%;
@@ -21417,7 +21424,7 @@ body.is-section .logo {
         box-sizing: border-box;
         justify-content: center;
         align-items: center;
-        background: #d0aaff;
+        background: #d0aaff !important;
         border-top:    2px solid #e6ccff;
         border-left:   2px solid #e6ccff;
         border-right:  2px solid #b388ff;
@@ -21427,24 +21434,28 @@ body.is-section .logo {
         padding: 10px;
         transition: border-color 0.15s ease;
     }
-    .termsandconditions-button-2-mobile:hover {
+    .termsandconditions-button-close-2-mobile:hover {
         border-top-color:    #b388ff;
         border-left-color:   #b388ff;
         border-right-color:  #e6ccff;
         border-bottom-color: #e6ccff;
     }
     /* BOTÓN CERRAR - TEXTO */
-    .termsandconditions-button-text-mobile {
+    .termsandconditions-button-close-text-mobile {
         display: block;
         font-family: 'Orbitron', sans-serif;
         font-size: 1rem;
+        font-weight: bold;
         color: #2a0070 !important;
         text-decoration: none;
         text-transform: uppercase;
+        text-align: center;
         line-height: 1;
+        margin: 0px;
+        padding: 0px;        
         transition: filter 0.15s ease;
     }
-    .termsandconditions-button-text-mobile:hover {
+    .termsandconditions-button-close-text-mobile:hover {
         filter: brightness(1.1);
     }
     /* CONTENEDOR */
@@ -21483,10 +21494,10 @@ body.is-section .logo {
         font-size: 1.05rem;
         color: #00FF00 !important;
         text-decoration: none;
-        line-height: 1.5;
         text-align: left;
+        line-height: 1.5;
         margin: 0 0 10px 0;
-        padding: 0px;
+        padding: 0px;      
     }
     .termsandconditions-text-end-mobile {
         margin-bottom: 0px;
@@ -21541,7 +21552,7 @@ body.is-section .logo {
         border: 4px solid #d0aaff;
         border-radius: 0px;
         margin: 0px;
-        padding: 4px 12px;
+        padding: 10px;
     }
     /* NOTIFICACIÓN - TÍTULO */
     .termsandconditions-notification-title-mobile {
@@ -21552,8 +21563,9 @@ body.is-section .logo {
         text-decoration: none;
         text-transform: uppercase;
         text-align: left;
-        line-height: 1.4;
-        margin: 0;
+        line-height: 1;
+        margin: 0px;
+        padding: 0px;
     }
     .termsandconditions-notification-title-mobile a {
         color: #2a0070 !important;
@@ -21596,15 +21608,14 @@ body.is-section .logo {
         text-transform: uppercase;
         text-align: center;
         line-height: 1.5;
-        margin: 0 0 15px 0;
+        margin: 0 0 10px 0;
         padding: 0px;
     }
     /* NOTIFICACIÓN - BOTÓN PERMANECER */
-    .termsandconditions-notification-button-1-mobile {
-        display: flex;
+    .termsandconditions-notification-button-stay-1-mobile {
+        display: block;
         width: fit-content;
         box-sizing: border-box;
-        justify-content: center;
         align-items: center;
         background: transparent !important;
         border-top:    2px solid #ffffff;
@@ -21612,22 +21623,20 @@ body.is-section .logo {
         border-right:  2px solid #8a55f0;
         border-bottom: 2px solid #8a55f0;
         border-radius: 0px;
-        margin: 0 auto;
-        padding: 0;
+        margin: 0px auto;
+        padding: 0px;
         transition: border-color 0.15s ease;
     }
-    .termsandconditions-notification-button-1-mobile:hover {
+    .termsandconditions-notification-button-stay-1-mobile:hover {
         border-top-color:    #8a55f0;
         border-left-color:   #8a55f0;
         border-right-color:  #ffffff;
         border-bottom-color: #ffffff;
     }
-    .termsandconditions-notification-button-2-mobile {
-        display: flex;
-        width: 100%;
-        height: 100%;
+    .termsandconditions-notification-button-stay-2-mobile {
+        display: block;
+        width: fit-content;
         box-sizing: border-box;
-        justify-content: center;
         align-items: center;
         background: #d0aaff !important;
         border-top:    2px solid #e6ccff;
@@ -21635,28 +21644,33 @@ body.is-section .logo {
         border-right:  2px solid #b388ff;
         border-bottom: 2px solid #b388ff;
         border-radius: 0px;
-        margin: 0;
+        margin: 0px;
         padding: 10px 20px;
         transition: border-color 0.15s ease;
     }
-    .termsandconditions-notification-button-2-mobile:hover {
+    .termsandconditions-notification-button-stay-2-mobile:hover {
         border-top-color:    #b388ff;
         border-left-color:   #b388ff;
         border-right-color:  #e6ccff;
         border-bottom-color: #e6ccff;
     }
     /* NOTIFICACIÓN - BOTÓN PERMANECER -TEXTO */
-    .termsandconditions-notification-button-text-mobile {
+    .termsandconditions-notification-button-stay-text-mobile {
         display: block;
         font-family: 'Orbitron', sans-serif;
         font-size: 1rem;
+        font-weight: bold;     
         color: #2a0070 !important;
+        text-decoration: none;
         text-transform: uppercase;
+        text-align: center;
         line-height: 1;
+        margin: 0px;
+        padding: 0px;        
         cursor: pointer;
         transition: filter 0.15s ease;
     }
-    .termsandconditions-notification-button-text-mobile:hover {
+    .termsandconditions-notification-button-stay-text-mobile:hover {
         filter: brightness(1.1);
     }
 /* ======================================
@@ -21670,8 +21684,8 @@ body.is-section .logo {
 .termsandconditions-notification-bar-mobile { display: block; }
 .termsandconditions-notification-information { display: none; }
 .termsandconditions-notification-information-mobile { display: block; }
-.termsandconditions-notification-button-2 { display: none; }
-.termsandconditions-notification-button-2-mobile { display: block; }
+.termsandconditions-notification-button-stay-2 { display: none; }
+.termsandconditions-notification-button-stay-2-mobile { display: block; }
 }
 @media (max-width: 360px) {
     .termsandconditions-title-mobile { font-size: 1.5rem; }
@@ -21685,7 +21699,6 @@ body.is-section .logo {
 /* ======================================
    PRIVACY POLICY - PC
 ====================================== */
-/* CONTENEDOR */
 .privacypolicy-container-1 {
     position: relative;
     width: 850px;
@@ -21722,7 +21735,7 @@ body.is-section .logo {
     border: 4px solid #d0aaff;
     border-radius: 0px;
     margin: 0px;
-    padding: 15px;
+    padding: 20px;   
 }
 /* TÍTULO */
 .privacypolicy-title {
@@ -21733,16 +21746,16 @@ body.is-section .logo {
     text-decoration: none;
     text-transform: uppercase;
     text-align: left;
-    line-height: 1.6;
+    line-height: 1;
     margin: 0px;
-    padding: 0px;
+    padding: 0px;    
 }
 .privacypolicy-title a {
     color: #ff00a9 !important;
     text-decoration: none;
 }
 /* BOTÓN CERRAR */
-.privacypolicy-button-1 {
+.privacypolicy-button-close-1 {
     display: flex;
     width: 40px;
     height: 40px;
@@ -21757,15 +21770,15 @@ body.is-section .logo {
     border-radius: 0px;
     margin: 0px;
     padding: 0px;
-    transition: border-color 0.15s ease;
+    transition: border-color 0.15s ease;    
 }
-.privacypolicy-button-1:hover {
+.privacypolicy-button-close-1:hover {
     border-top-color:    #8a55f0;
     border-left-color:   #8a55f0;
     border-right-color:  #ffffff;
     border-bottom-color: #ffffff;
 }
-.privacypolicy-button-2 {
+.privacypolicy-button-close-2 {
     display: flex;
     width: 100%;
     height: 100%;
@@ -21780,16 +21793,16 @@ body.is-section .logo {
     border-radius: 0px;
     margin: 0px;
     padding: 10px;
-    transition: border-color 0.15s ease;
+    transition: border-color 0.15s ease;    
 }
-.privacypolicy-button-2:hover {
+.privacypolicy-button-close-2:hover {
     border-top-color:    #b388ff;
     border-left-color:   #b388ff;
     border-right-color:  #e6ccff;
     border-bottom-color: #e6ccff;
 }
 /* BOTÓN - CERRAR - TEXTO */
-.privacypolicy-button-text {
+.privacypolicy-button-close-text {
     display: block;
     font-family: 'Orbitron', sans-serif;
     font-size: 1.2rem;
@@ -21797,10 +21810,12 @@ body.is-section .logo {
     text-decoration: none;
     text-transform: uppercase;
     line-height: 1;
+    margin: 0px;
+    padding: 0px;    
     cursor: pointer;
-    transition: filter 0.15s ease;
+    transition: filter 0.15s ease;    
 }
-.privacypolicy-button-text:hover {
+.privacypolicy-button-close-text:hover {
     filter: brightness(1.1);
 }
 /* CONTENEDOR */
@@ -21866,7 +21881,7 @@ body.is-section .logo {
     padding: 0px;
     opacity: 0;
     pointer-events: none;
-    transition: opacity 0.3s ease, transform 0.3s ease;
+    transition: opacity 0.3s ease, transform 0.3s ease;    
 }
 .privacypolicy-notification-1.show {
     opacity: 1;
@@ -21897,7 +21912,7 @@ body.is-section .logo {
     border: 4px solid #d0aaff;
     border-radius: 0px;
     margin: 0px;
-    padding: 4px 12px;
+    padding: 10px;
 }
 /* NOTIFICACIÓN - TÍTULO */
 .privacypolicy-notification-title {
@@ -21908,7 +21923,7 @@ body.is-section .logo {
     text-decoration: none;
     text-transform: uppercase;
     text-align: left;
-    line-height: 1.4;
+    line-height: 1;
     margin: 0px;
     padding: 0px;
 }
@@ -21944,7 +21959,7 @@ body.is-section .logo {
     box-sizing: border-box;
     margin: 0px;
     padding: 0px;
-    }
+}
 /* NOTIFICACIÓN - TEXTO */
 .privacypolicy-notification-text {
     font-family: 'Share Tech Mono', monospace;
@@ -21957,11 +21972,10 @@ body.is-section .logo {
     padding: 0px;
 }
 /* NOTIFICACIÓN - BOTÓN PERMANECER */
-.privacypolicy-notification-button-1 {
-    display: flex;
+.privacypolicy-notification-button-stay-1 {
+    display: block;
     width: fit-content;
     box-sizing: border-box;
-    justify-content: center;
     align-items: center;
     background: transparent !important;
     border-top:    2px solid #ffffff;
@@ -21973,18 +21987,16 @@ body.is-section .logo {
     padding: 0px;
     transition: border-color 0.15s ease;
 }
-.privacypolicy-notification-button-1:hover {
+.privacypolicy-notification-button-stay-1:hover {
     border-top-color:    #8a55f0;
     border-left-color:   #8a55f0;
     border-right-color:  #ffffff;
     border-bottom-color: #ffffff;
 }
-.privacypolicy-notification-button-2 {
-    display: flex;
-    width: 100%;
-    height: 100%;
+.privacypolicy-notification-button-stay-2 {
+    display: block;
+    width: fit-content;
     box-sizing: border-box;
-    justify-content: center;
     align-items: center;
     background: #d0aaff !important;
     border-top:    2px solid #e6ccff;
@@ -21996,24 +22008,29 @@ body.is-section .logo {
     padding: 10px 20px;
     transition: border-color 0.15s ease;
 }
-.privacypolicy-notification-button-2:hover {
+.privacypolicy-notification-button-stay-2:hover {
     border-top-color:    #b388ff;
     border-left-color:   #b388ff;
     border-right-color:  #e6ccff;
     border-bottom-color: #e6ccff;
 }
 /* NOTIFICACIÓN - BOTÓN PERMANECER - TEXTO */
-.privacypolicy-notification-button-text {
+.privacypolicy-notification-button-stay-text {
     display: block;
     font-family: 'Orbitron', sans-serif;
     font-size: 1.2rem;
+    font-weight: bold;
     color: #2a0070 !important;
+    text-decoration: none;
     text-transform: uppercase;
+    text-align: center;
     line-height: 1;
+    margin: 0px;
+    padding: 0px;    
     cursor: pointer;
     transition: filter 0.15s ease;
 }
-.privacypolicy-notification-button-text:hover {
+.privacypolicy-notification-button-stay-text:hover {
     filter: brightness(1.1);
 }
 /* ======================================
@@ -22027,13 +22044,12 @@ body.is-section .logo {
 .privacypolicy-notification-bar-mobile { display: none; }
 .privacypolicy-notification-information { display: block; }
 .privacypolicy-notification-information-mobile { display: none; }
-.privacypolicy-notification-button-2 { display: block; }
-.privacypolicy-notification-button-2-mobile { display: none; }
+.privacypolicy-notification-button-stay-2 { display: block; }
+.privacypolicy-notification-button-stay-2-mobile { display: none; }
 /* ======================================
-   PRIVACY POLICY - RESPONSIVE
+   RESPONSIVE: PRIVACY POLICY
 ====================================== */
 @media (max-width: 600px) {
-    /* CONTENEDOR */
     .privacypolicy-container-1-mobile {
         position: relative;
         width: 90%;
@@ -22044,7 +22060,7 @@ body.is-section .logo {
         border-right:  2px solid #8a55f0;
         border-bottom: 2px solid #8a55f0;
         border-radius: 0px;
-        margin: 80px auto 40px auto;
+        margin: 40px auto 40px auto;
         padding: 0px;
     }
     .privacypolicy-container-2-mobile {
@@ -22058,15 +22074,15 @@ body.is-section .logo {
         border-bottom: 2px solid #b388ff;
         border-radius: 0px;
         margin: 0px;
-        padding: 0px;
+        padding: 0px;       
     }
     /* BARRA */
     .privacypolicy-bar-mobile {
         display: flex;
-        justify-content: space-between;
-        align-items: center;
         width: 100%;
         box-sizing: border-box;
+        justify-content: space-between;
+        align-items: center;
         background: #2a0070 !important;
         border: 4px solid #d0aaff;
         border-radius: 0px;
@@ -22082,16 +22098,16 @@ body.is-section .logo {
         text-decoration: none;
         text-transform: uppercase;
         text-align: left;
-        line-height: 1.3;
+        line-height: 1;
         margin: 0px;
-        padding: 0px;
+        padding: 0px;        
     }
     .privacypolicy-title-mobile a {
         color: #ff00a9 !important;
         text-decoration: none;
     }
     /* BOTÓN CERRAR */
-    .privacypolicy-button-1-mobile {
+    .privacypolicy-button-close-1-mobile {
         position: relative;
         display: flex;
         width: 35px;
@@ -22109,13 +22125,13 @@ body.is-section .logo {
         padding: 0px;
         transition: border-color 0.15s ease;
     }
-    .privacypolicy-button-1-mobile:hover {
+    .privacypolicy-button-close-1-mobile:hover {
         border-top-color:    #8a55f0;
         border-left-color:   #8a55f0;
         border-right-color:  #ffffff;
         border-bottom-color: #ffffff;
     }
-    .privacypolicy-button-2-mobile {
+    .privacypolicy-button-close-2-mobile {
         position: relative;
         display: flex;
         width: 100%;
@@ -22123,7 +22139,7 @@ body.is-section .logo {
         box-sizing: border-box;
         justify-content: center;
         align-items: center;
-        background: #d0aaff;
+        background: #d0aaff !important;
         border-top:    2px solid #e6ccff;
         border-left:   2px solid #e6ccff;
         border-right:  2px solid #b388ff;
@@ -22133,24 +22149,28 @@ body.is-section .logo {
         padding: 10px;
         transition: border-color 0.15s ease;
     }
-    .privacypolicy-button-2-mobile:hover {
+    .privacypolicy-button-close-2-mobile:hover {
         border-top-color:    #b388ff;
         border-left-color:   #b388ff;
         border-right-color:  #e6ccff;
         border-bottom-color: #e6ccff;
     }
     /* BOTÓN CERRAR - TEXTO */
-    .privacypolicy-button-text-mobile {
+    .privacypolicy-button-close-text-mobile {
         display: block;
         font-family: 'Orbitron', sans-serif;
         font-size: 1rem;
+        font-weight: bold;
         color: #2a0070 !important;
         text-decoration: none;
         text-transform: uppercase;
+        text-align: center;
         line-height: 1;
+        margin: 0px;
+        padding: 0px;        
         transition: filter 0.15s ease;
     }
-    .privacypolicy-button-text-mobile:hover {
+    .privacypolicy-button-close-text-mobile:hover {
         filter: brightness(1.1);
     }
     /* CONTENEDOR */
@@ -22189,10 +22209,10 @@ body.is-section .logo {
         font-size: 1.05rem;
         color: #00FF00 !important;
         text-decoration: none;
-        line-height: 1.5;
         text-align: left;
+        line-height: 1.5;
         margin: 0 0 10px 0;
-        padding: 0px;
+        padding: 0px;      
     }
     .privacypolicy-text-end-mobile {
         margin-bottom: 0px;
@@ -22247,7 +22267,7 @@ body.is-section .logo {
         border: 4px solid #d0aaff;
         border-radius: 0px;
         margin: 0px;
-        padding: 4px 12px;
+        padding: 10px;
     }
     /* NOTIFICACIÓN - TÍTULO */
     .privacypolicy-notification-title-mobile {
@@ -22258,8 +22278,9 @@ body.is-section .logo {
         text-decoration: none;
         text-transform: uppercase;
         text-align: left;
-        line-height: 1.4;
-        margin: 0;
+        line-height: 1;
+        margin: 0px;
+        padding: 0px;
     }
     .privacypolicy-notification-title-mobile a {
         color: #2a0070 !important;
@@ -22302,15 +22323,14 @@ body.is-section .logo {
         text-transform: uppercase;
         text-align: center;
         line-height: 1.5;
-        margin: 0 0 15px 0;
+        margin: 0 0 10px 0;
         padding: 0px;
     }
     /* NOTIFICACIÓN - BOTÓN PERMANECER */
-    .privacypolicy-notification-button-1-mobile {
-        display: flex;
+    .privacypolicy-notification-button-stay-1-mobile {
+        display: block;
         width: fit-content;
         box-sizing: border-box;
-        justify-content: center;
         align-items: center;
         background: transparent !important;
         border-top:    2px solid #ffffff;
@@ -22318,22 +22338,20 @@ body.is-section .logo {
         border-right:  2px solid #8a55f0;
         border-bottom: 2px solid #8a55f0;
         border-radius: 0px;
-        margin: 0 auto;
-        padding: 0;
+        margin: 0px auto;
+        padding: 0px;
         transition: border-color 0.15s ease;
     }
-    .privacypolicy-notification-button-1-mobile:hover {
+    .privacypolicy-notification-button-stay-1-mobile:hover {
         border-top-color:    #8a55f0;
         border-left-color:   #8a55f0;
         border-right-color:  #ffffff;
         border-bottom-color: #ffffff;
     }
-    .privacypolicy-notification-button-2-mobile {
-        display: flex;
-        width: 100%;
-        height: 100%;
+    .privacypolicy-notification-button-stay-2-mobile {
+        display: block;
+        width: fit-content;
         box-sizing: border-box;
-        justify-content: center;
         align-items: center;
         background: #d0aaff !important;
         border-top:    2px solid #e6ccff;
@@ -22341,28 +22359,33 @@ body.is-section .logo {
         border-right:  2px solid #b388ff;
         border-bottom: 2px solid #b388ff;
         border-radius: 0px;
-        margin: 0;
+        margin: 0px;
         padding: 10px 20px;
         transition: border-color 0.15s ease;
     }
-    .privacypolicy-notification-button-2-mobile:hover {
+    .privacypolicy-notification-button-stay-2-mobile:hover {
         border-top-color:    #b388ff;
         border-left-color:   #b388ff;
         border-right-color:  #e6ccff;
         border-bottom-color: #e6ccff;
     }
     /* NOTIFICACIÓN - BOTÓN PERMANECER -TEXTO */
-    .privacypolicy-notification-button-text-mobile {
+    .privacypolicy-notification-button-stay-text-mobile {
         display: block;
         font-family: 'Orbitron', sans-serif;
         font-size: 1rem;
+        font-weight: bold;     
         color: #2a0070 !important;
+        text-decoration: none;
         text-transform: uppercase;
+        text-align: center;
         line-height: 1;
+        margin: 0px;
+        padding: 0px;        
         cursor: pointer;
         transition: filter 0.15s ease;
     }
-    .privacypolicy-notification-button-text-mobile:hover {
+    .privacypolicy-notification-button-stay-text-mobile:hover {
         filter: brightness(1.1);
     }
 /* ======================================
@@ -22376,8 +22399,8 @@ body.is-section .logo {
 .privacypolicy-notification-bar-mobile { display: block; }
 .privacypolicy-notification-information { display: none; }
 .privacypolicy-notification-information-mobile { display: block; }
-.privacypolicy-notification-button-2 { display: none; }
-.privacypolicy-notification-button-2-mobile { display: block; }
+.privacypolicy-notification-button-stay-2 { display: none; }
+.privacypolicy-notification-button-stay-2-mobile { display: block; }
 }
 @media (max-width: 360px) {
     .privacypolicy-title-mobile { font-size: 1.5rem; }
@@ -22391,7 +22414,6 @@ body.is-section .logo {
 /* ======================================
    COOKIE POLICY - PC
 ====================================== */
-/* CONTENEDOR */
 .cookiepolicy-container-1 {
     position: relative;
     width: 850px;
@@ -22428,7 +22450,7 @@ body.is-section .logo {
     border: 4px solid #d0aaff;
     border-radius: 0px;
     margin: 0px;
-    padding: 15px;
+    padding: 20px;   
 }
 /* TÍTULO */
 .cookiepolicy-title {
@@ -22439,16 +22461,16 @@ body.is-section .logo {
     text-decoration: none;
     text-transform: uppercase;
     text-align: left;
-    line-height: 1.6;
+    line-height: 1;
     margin: 0px;
-    padding: 0px;
+    padding: 0px;    
 }
 .cookiepolicy-title a {
     color: #ff00a9 !important;
     text-decoration: none;
 }
 /* BOTÓN CERRAR */
-.cookiepolicy-button-1 {
+.cookiepolicy-button-close-1 {
     display: flex;
     width: 40px;
     height: 40px;
@@ -22463,15 +22485,15 @@ body.is-section .logo {
     border-radius: 0px;
     margin: 0px;
     padding: 0px;
-    transition: border-color 0.15s ease;
+    transition: border-color 0.15s ease;    
 }
-.cookiepolicy-button-1:hover {
+.cookiepolicy-button-close-1:hover {
     border-top-color:    #8a55f0;
     border-left-color:   #8a55f0;
     border-right-color:  #ffffff;
     border-bottom-color: #ffffff;
 }
-.cookiepolicy-button-2 {
+.cookiepolicy-button-close-2 {
     display: flex;
     width: 100%;
     height: 100%;
@@ -22486,16 +22508,16 @@ body.is-section .logo {
     border-radius: 0px;
     margin: 0px;
     padding: 10px;
-    transition: border-color 0.15s ease;
+    transition: border-color 0.15s ease;    
 }
-.cookiepolicy-button-2:hover {
+.cookiepolicy-button-close-2:hover {
     border-top-color:    #b388ff;
     border-left-color:   #b388ff;
     border-right-color:  #e6ccff;
     border-bottom-color: #e6ccff;
 }
 /* BOTÓN - CERRAR - TEXTO */
-.cookiepolicy-button-text {
+.cookiepolicy-button-close-text {
     display: block;
     font-family: 'Orbitron', sans-serif;
     font-size: 1.2rem;
@@ -22503,10 +22525,12 @@ body.is-section .logo {
     text-decoration: none;
     text-transform: uppercase;
     line-height: 1;
+    margin: 0px;
+    padding: 0px;    
     cursor: pointer;
-    transition: filter 0.15s ease;
+    transition: filter 0.15s ease;    
 }
-.cookiepolicy-button-text:hover {
+.cookiepolicy-button-close-text:hover {
     filter: brightness(1.1);
 }
 /* CONTENEDOR */
@@ -22572,7 +22596,7 @@ body.is-section .logo {
     padding: 0px;
     opacity: 0;
     pointer-events: none;
-    transition: opacity 0.3s ease, transform 0.3s ease;
+    transition: opacity 0.3s ease, transform 0.3s ease;    
 }
 .cookiepolicy-notification-1.show {
     opacity: 1;
@@ -22603,7 +22627,7 @@ body.is-section .logo {
     border: 4px solid #d0aaff;
     border-radius: 0px;
     margin: 0px;
-    padding: 4px 12px;
+    padding: 10px;
 }
 /* NOTIFICACIÓN - TÍTULO */
 .cookiepolicy-notification-title {
@@ -22614,7 +22638,7 @@ body.is-section .logo {
     text-decoration: none;
     text-transform: uppercase;
     text-align: left;
-    line-height: 1.4;
+    line-height: 1;
     margin: 0px;
     padding: 0px;
 }
@@ -22650,7 +22674,7 @@ body.is-section .logo {
     box-sizing: border-box;
     margin: 0px;
     padding: 0px;
-    }
+}
 /* NOTIFICACIÓN - TEXTO */
 .cookiepolicy-notification-text {
     font-family: 'Share Tech Mono', monospace;
@@ -22663,11 +22687,10 @@ body.is-section .logo {
     padding: 0px;
 }
 /* NOTIFICACIÓN - BOTÓN PERMANECER */
-.cookiepolicy-notification-button-1 {
-    display: flex;
+.cookiepolicy-notification-button-stay-1 {
+    display: block;
     width: fit-content;
     box-sizing: border-box;
-    justify-content: center;
     align-items: center;
     background: transparent !important;
     border-top:    2px solid #ffffff;
@@ -22679,18 +22702,16 @@ body.is-section .logo {
     padding: 0px;
     transition: border-color 0.15s ease;
 }
-.cookiepolicy-notification-button-1:hover {
+.cookiepolicy-notification-button-stay-1:hover {
     border-top-color:    #8a55f0;
     border-left-color:   #8a55f0;
     border-right-color:  #ffffff;
     border-bottom-color: #ffffff;
 }
-.cookiepolicy-notification-button-2 {
-    display: flex;
-    width: 100%;
-    height: 100%;
+.cookiepolicy-notification-button-stay-2 {
+    display: block;
+    width: fit-content;
     box-sizing: border-box;
-    justify-content: center;
     align-items: center;
     background: #d0aaff !important;
     border-top:    2px solid #e6ccff;
@@ -22702,24 +22723,29 @@ body.is-section .logo {
     padding: 10px 20px;
     transition: border-color 0.15s ease;
 }
-.cookiepolicy-notification-button-2:hover {
+.cookiepolicy-notification-button-stay-2:hover {
     border-top-color:    #b388ff;
     border-left-color:   #b388ff;
     border-right-color:  #e6ccff;
     border-bottom-color: #e6ccff;
 }
 /* NOTIFICACIÓN - BOTÓN PERMANECER - TEXTO */
-.cookiepolicy-notification-button-text {
+.cookiepolicy-notification-button-stay-text {
     display: block;
     font-family: 'Orbitron', sans-serif;
     font-size: 1.2rem;
+    font-weight: bold;
     color: #2a0070 !important;
+    text-decoration: none;
     text-transform: uppercase;
+    text-align: center;
     line-height: 1;
+    margin: 0px;
+    padding: 0px;    
     cursor: pointer;
     transition: filter 0.15s ease;
 }
-.cookiepolicy-notification-button-text:hover {
+.cookiepolicy-notification-button-stay-text:hover {
     filter: brightness(1.1);
 }
 /* ======================================
@@ -22733,13 +22759,12 @@ body.is-section .logo {
 .cookiepolicy-notification-bar-mobile { display: none; }
 .cookiepolicy-notification-information { display: block; }
 .cookiepolicy-notification-information-mobile { display: none; }
-.cookiepolicy-notification-button-2 { display: block; }
-.cookiepolicy-notification-button-2-mobile { display: none; }
+.cookiepolicy-notification-button-stay-2 { display: block; }
+.cookiepolicy-notification-button-stay-2-mobile { display: none; }
 /* ======================================
-   COOKIE POLICY - RESPONSIVE
+   RESPONSIVE: COOKIE POLICY
 ====================================== */
 @media (max-width: 600px) {
-    /* CONTENEDOR */
     .cookiepolicy-container-1-mobile {
         position: relative;
         width: 90%;
@@ -22750,7 +22775,7 @@ body.is-section .logo {
         border-right:  2px solid #8a55f0;
         border-bottom: 2px solid #8a55f0;
         border-radius: 0px;
-        margin: 80px auto 40px auto;
+        margin: 40px auto 40px auto;
         padding: 0px;
     }
     .cookiepolicy-container-2-mobile {
@@ -22764,15 +22789,15 @@ body.is-section .logo {
         border-bottom: 2px solid #b388ff;
         border-radius: 0px;
         margin: 0px;
-        padding: 0px;
+        padding: 0px;       
     }
     /* BARRA */
     .cookiepolicy-bar-mobile {
         display: flex;
-        justify-content: space-between;
-        align-items: center;
         width: 100%;
         box-sizing: border-box;
+        justify-content: space-between;
+        align-items: center;
         background: #2a0070 !important;
         border: 4px solid #d0aaff;
         border-radius: 0px;
@@ -22788,16 +22813,16 @@ body.is-section .logo {
         text-decoration: none;
         text-transform: uppercase;
         text-align: left;
-        line-height: 1.3;
+        line-height: 1;
         margin: 0px;
-        padding: 0px;
+        padding: 0px;        
     }
     .cookiepolicy-title-mobile a {
         color: #ff00a9 !important;
         text-decoration: none;
     }
     /* BOTÓN CERRAR */
-    .cookiepolicy-button-1-mobile {
+    .cookiepolicy-button-close-1-mobile {
         position: relative;
         display: flex;
         width: 35px;
@@ -22815,13 +22840,13 @@ body.is-section .logo {
         padding: 0px;
         transition: border-color 0.15s ease;
     }
-    .cookiepolicy-button-1-mobile:hover {
+    .cookiepolicy-button-close-1-mobile:hover {
         border-top-color:    #8a55f0;
         border-left-color:   #8a55f0;
         border-right-color:  #ffffff;
         border-bottom-color: #ffffff;
     }
-    .cookiepolicy-button-2-mobile {
+    .cookiepolicy-button-close-2-mobile {
         position: relative;
         display: flex;
         width: 100%;
@@ -22829,7 +22854,7 @@ body.is-section .logo {
         box-sizing: border-box;
         justify-content: center;
         align-items: center;
-        background: #d0aaff;
+        background: #d0aaff !important;
         border-top:    2px solid #e6ccff;
         border-left:   2px solid #e6ccff;
         border-right:  2px solid #b388ff;
@@ -22839,24 +22864,28 @@ body.is-section .logo {
         padding: 10px;
         transition: border-color 0.15s ease;
     }
-    .cookiepolicy-button-2-mobile:hover {
+    .cookiepolicy-button-close-2-mobile:hover {
         border-top-color:    #b388ff;
         border-left-color:   #b388ff;
         border-right-color:  #e6ccff;
         border-bottom-color: #e6ccff;
     }
     /* BOTÓN CERRAR - TEXTO */
-    .cookiepolicy-button-text-mobile {
+    .cookiepolicy-button-close-text-mobile {
         display: block;
         font-family: 'Orbitron', sans-serif;
         font-size: 1rem;
+        font-weight: bold;
         color: #2a0070 !important;
         text-decoration: none;
         text-transform: uppercase;
+        text-align: center;
         line-height: 1;
+        margin: 0px;
+        padding: 0px;        
         transition: filter 0.15s ease;
     }
-    .cookiepolicy-button-text-mobile:hover {
+    .cookiepolicy-button-close-text-mobile:hover {
         filter: brightness(1.1);
     }
     /* CONTENEDOR */
@@ -22895,10 +22924,10 @@ body.is-section .logo {
         font-size: 1.05rem;
         color: #00FF00 !important;
         text-decoration: none;
-        line-height: 1.5;
         text-align: left;
+        line-height: 1.5;
         margin: 0 0 10px 0;
-        padding: 0px;
+        padding: 0px;      
     }
     .cookiepolicy-text-end-mobile {
         margin-bottom: 0px;
@@ -22953,7 +22982,7 @@ body.is-section .logo {
         border: 4px solid #d0aaff;
         border-radius: 0px;
         margin: 0px;
-        padding: 4px 12px;
+        padding: 10px;
     }
     /* NOTIFICACIÓN - TÍTULO */
     .cookiepolicy-notification-title-mobile {
@@ -22964,8 +22993,9 @@ body.is-section .logo {
         text-decoration: none;
         text-transform: uppercase;
         text-align: left;
-        line-height: 1.4;
-        margin: 0;
+        line-height: 1;
+        margin: 0px;
+        padding: 0px;
     }
     .cookiepolicy-notification-title-mobile a {
         color: #2a0070 !important;
@@ -23008,15 +23038,14 @@ body.is-section .logo {
         text-transform: uppercase;
         text-align: center;
         line-height: 1.5;
-        margin: 0 0 15px 0;
+        margin: 0 0 10px 0;
         padding: 0px;
     }
     /* NOTIFICACIÓN - BOTÓN PERMANECER */
-    .cookiepolicy-notification-button-1-mobile {
-        display: flex;
+    .cookiepolicy-notification-button-stay-1-mobile {
+        display: block;
         width: fit-content;
         box-sizing: border-box;
-        justify-content: center;
         align-items: center;
         background: transparent !important;
         border-top:    2px solid #ffffff;
@@ -23024,22 +23053,20 @@ body.is-section .logo {
         border-right:  2px solid #8a55f0;
         border-bottom: 2px solid #8a55f0;
         border-radius: 0px;
-        margin: 0 auto;
-        padding: 0;
+        margin: 0px auto;
+        padding: 0px;
         transition: border-color 0.15s ease;
     }
-    .cookiepolicy-notification-button-1-mobile:hover {
+    .cookiepolicy-notification-button-stay-1-mobile:hover {
         border-top-color:    #8a55f0;
         border-left-color:   #8a55f0;
         border-right-color:  #ffffff;
         border-bottom-color: #ffffff;
     }
-    .cookiepolicy-notification-button-2-mobile {
-        display: flex;
-        width: 100%;
-        height: 100%;
+    .cookiepolicy-notification-button-stay-2-mobile {
+        display: block;
+        width: fit-content;
         box-sizing: border-box;
-        justify-content: center;
         align-items: center;
         background: #d0aaff !important;
         border-top:    2px solid #e6ccff;
@@ -23047,28 +23074,33 @@ body.is-section .logo {
         border-right:  2px solid #b388ff;
         border-bottom: 2px solid #b388ff;
         border-radius: 0px;
-        margin: 0;
+        margin: 0px;
         padding: 10px 20px;
         transition: border-color 0.15s ease;
     }
-    .cookiepolicy-notification-button-2-mobile:hover {
+    .cookiepolicy-notification-button-stay-2-mobile:hover {
         border-top-color:    #b388ff;
         border-left-color:   #b388ff;
         border-right-color:  #e6ccff;
         border-bottom-color: #e6ccff;
     }
     /* NOTIFICACIÓN - BOTÓN PERMANECER -TEXTO */
-    .cookiepolicy-notification-button-text-mobile {
+    .cookiepolicy-notification-button-stay-text-mobile {
         display: block;
         font-family: 'Orbitron', sans-serif;
         font-size: 1rem;
+        font-weight: bold;     
         color: #2a0070 !important;
+        text-decoration: none;
         text-transform: uppercase;
+        text-align: center;
         line-height: 1;
+        margin: 0px;
+        padding: 0px;        
         cursor: pointer;
         transition: filter 0.15s ease;
     }
-    .cookiepolicy-notification-button-text-mobile:hover {
+    .cookiepolicy-notification-button-stay-text-mobile:hover {
         filter: brightness(1.1);
     }
 /* ======================================
@@ -23082,8 +23114,8 @@ body.is-section .logo {
 .cookiepolicy-notification-bar-mobile { display: block; }
 .cookiepolicy-notification-information { display: none; }
 .cookiepolicy-notification-information-mobile { display: block; }
-.cookiepolicy-notification-button-2 { display: none; }
-.cookiepolicy-notification-button-2-mobile { display: block; }
+.cookiepolicy-notification-button-stay-2 { display: none; }
+.cookiepolicy-notification-button-stay-2-mobile { display: block; }
 }
 @media (max-width: 360px) {
     .cookiepolicy-title-mobile { font-size: 1.5rem; }
