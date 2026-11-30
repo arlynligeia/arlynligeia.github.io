@@ -471,20 +471,6 @@ document.addEventListener('DOMContentLoaded', function () {
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 /* ======================================
    SCRIPT: NOTIFICACIÓN UNIVERSE - PC
 ====================================== */
@@ -758,12 +744,12 @@ document.addEventListener('DOMContentLoaded', function () {
 
 
 
-/* ===========================================
+/* ======================================
    SCRIPT: NOTIFICACIÓN BRAND STRUCTURE - PC
-=========================================== */
+====================================== */
 document.addEventListener('DOMContentLoaded', function () {
     const closeBtn        = document.getElementById('brandstructure-button-close');
-    const notification    = document.getElementById('brandstructure-button-notification');
+    const notification    = document.getElementById('brandstructure-notification');
     const notificationBtn = document.getElementById('brandstructure-button-stay');
     if (closeBtn && notification && notificationBtn) {
         // Al hacer clic en la X → mostrar notificación
@@ -776,12 +762,12 @@ document.addEventListener('DOMContentLoaded', function () {
         });
     }
 });
-/* ===============================================
+/* ======================================
    SCRIPT: NOTIFICACIÓN BRAND STRUCTURE - MOBILE
-=============================================== */
+====================================== */
 document.addEventListener('DOMContentLoaded', function () {
     const closeBtnMobile        = document.getElementById('brandstructure-button-close-mobile');
-    const notificationMobile    = document.getElementById('brandstructure-button-notification-mobile');
+    const notificationMobile    = document.getElementById('brandstructure-notification-mobile');
     const notificationBtnMobile = document.getElementById('brandstructure-button-stay-mobile');
     if (closeBtnMobile && notificationMobile && notificationBtnMobile) {
         // Al hacer clic en la X → mostrar notificación
@@ -794,6 +780,7 @@ document.addEventListener('DOMContentLoaded', function () {
         });
     }
 });
+
 
 
 
